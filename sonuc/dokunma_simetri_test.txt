@@ -1,0 +1,10 @@
+INFO       Cache size for target 'cython': 1164 MB.
+You can call clear_cache('cython') to delete all files from the cache or manually delete files in the 'C:\Users\<kullanici>\.cython\brian_extensions' directory. [brian2]
+dokunmasız: 0 nöron, sol toplam 0 Hz, sağ toplam 0 Hz
+orijinal: 233 nöron, sol toplam 3994 Hz, sağ toplam 8604 Hz
+ters: 236 nöron, sol toplam 8088 Hz, sağ toplam 4610 Hz
+simetrik: 381 nöron, sol toplam 6041 Hz, sağ toplam 6607 Hz
+[dokunmasız] ort: DNp09 0.0, DNg100 11.2, DNg97 4.5, DNb08 2.2, MDN 0.0, DNp01 0.0, donL 9.2, donR 3.5 | sol-sağ farkı (tohum başı) [1.0, 22.0, -3.0, 3.0]
+[orijinal] ort: DNp09 0.0, DNg100 30.8, DNg97 30.2, DNb08 6.9, MDN 0.8, DNp01 0.0, donL 13.8, donR 12.8 | sol-sağ farkı (tohum başı) [4.0, 7.0, -3.0, -4.0]
+[ters] ort: DNp09 0.0, DNg100 9.5, DNg97 34.8, DNb08 5.9, MDN 0.1, DNp01 0.0, donL 20.0, donR 15.2 | sol-sağ farkı (tohum başı) [12.0, 6.0, 2.0, -1.0]
+[simetrik] ort: DNp09 0.0, DNg100 18.2, DNg97 35.2, DNb08 9.9, MDN 0.1, DNp01 0.0, donL 16.8, donR 13.0 | sol-sağ farkı (tohum başı) [14.0, 4.0, -1.0, -2.0]

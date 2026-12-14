@@ -1,0 +1,92 @@
+SİNEK BEYNİ DENEY KLASÖRÜ
+=========================
+
+Bu klasördeki program, gerçek bir meyve sineğinin beyin + sinir kordonu bağlantı haritasıyla
+(BANC, 162.733 nöron, 13,4 milyon bağlantı) çalışır. Bir nöron grubunu uyarırsın, beynin ve
+bacak kaslarının tepkisini görürsün.
+
+DOSYALAR
+--------
+  BASLAT.bat          Çift tıkla, program açılır.
+  deney.py            Programın kendisi.
+  ornek_calisma.txt   Gerçek bir örnek çalışma: program ne sordu, ne yazıldı, ne çıktı.
+  sonuclar.txt        Senin yaptığın her deney buraya eklenir.
+
+NASIL KULLANILIR (adım adım)
+----------------------------
+1) BASLAT.bat'a çift tıkla. Siyah bir pencere açılır, "Beyin kuruluyor" yazar (10-40 sn).
+2) Program sorar:  "Seçimin (1-12):"
+      1-11 arası hazır deneylerden birinin numarasını yaz, Enter'a bas.
+      12 yazarsan kendi istediğin nöron türünü sorar (ör. DNg97). Yanlış yazarsan benzer adları önerir.
+3) Program sorar:  "Kaç Hz ile uyaralım [Enter = 150]:"
+      Hiçbir şey yazmadan Enter'a basarsan önerilen değer kullanılır. (Önerim: Enter.)
+      Hz = o nöronlar saniyede kaç kez ateşlesin. 1-400 arası yazabilirsin.
+4) Program sorar:  "Kaç milisaniye sürsün [Enter = 500]:"
+      Enter = yarım saniye. 50-3000 arası yazabilirsin. Uzun süre = daha uzun hesaplama.
+5) Sonuç ekrana yazılır (yaklaşık 6-10 saniye sonra) ve sonuclar.txt'ye kaydedilir.
+6) "Başka deney yapalım mı? (e/h)":  e = devam, h = çıkış.
+
+ÖRNEK (ornek_calisma.txt'deki gerçek çalışmadan)
+-----------------------------------------------
+  Seçimin (1-12): 9                 <- karına dokunma
+  Kaç Hz ...  [Enter = 100]:        <- sadece Enter
+  Kaç milisaniye ... [Enter = 500]: <- sadece Enter
+  SONUÇ: Yürüme nöronları: DNg100 22 Hz, DNg97 23 Hz, DNg16 37 Hz ...
+         YORUM: bacaklar çalıştı (yürüme/bacak hareketi başladı)
+  -> Sinek bir DOKUNUŞU hissetti ve beyni kendi kendine "yürü" kararı verdi.
+
+  Seçimin (1-12): 12                <- kendi nöronum
+  Nöron türünün adı: DNb08          <- tür adı (büyük/küçük harf önemli)
+  SONUÇ: bacaklar çalıştı; DNg100 ve DNg16 de kendiliğinden ateşledi (yürüme devresi birbirine bağlı)
+
+HANGİ GİRDİLER ÇALIŞIYOR? (iki toplu taramadan çıkan gerçek sonuçlar)
+--------------------------------------------------------------------
+A) DUYULAR (sineğin dışarıdan hissettiği şeyler) -> en doğal olanlar bunlar
+
+  Duyu                                   Sonuç                                       Program
+  -------------------------------------  ------------------------------------------  -----------
+  Karına dokunma (karın kılları)         yürüme nöronları + bacaklar (63 kas nöronu)  menü 9
+  Bacaklara dokunma (orta bacak kılları) bacaklar en güçlü (75 kas nöronu) + dönme    menü 10
+  Görsel nesne dedektörleri LC31a,       yürüme nöronları + bacaklar (45-60) + dönme  menü 12 ->
+    LC18, LC9, LLPC1                                                                    LC31a vb.
+  Feromon kokusu ORN_DA1 (cVA)           DNb08, DNpe002 + bacaklar (35)                menü 11
+  Nem, sıcaklık (anten)                  dönme + bacaklar (29-35)                     -
+  Ses/titreşim (anten JO-A/B)            KAÇIŞ nöronu DNp01 (67 Hz)                   -
+  Yaklaşan nesne (LPLC2, LC4)            KAÇIŞ nöronu DNp01 (63 Hz)                   menü 6
+  Ağız kılları, yutak/bağırsak tadı      yeme kasları (8-9/57)                        -
+  Şeker tadı                             yeme kasları (4/57), bacak yok               menü 1
+  Meyve kokusu (DM1/DM4/VA2)             sadece dönme, bacak yok                      menü 3/4
+  Acı, rüzgâr (JO-C/E)                   belirgin karar yok                           menü 2/5
+
+  Not: "Tüm koku nöronları birden" uyarılırsa koku merkezi kilitleniyor (123 nöron 200 Hz üstü).
+  Gerçekte tüm kokular aynı anda gelmez; tek tek koku türleri kilitlenme yapmıyor.
+
+B) İNEN NÖRONLAR (beyinden sinir kordonuna giden komutlar) -> 464 türün hepsi denendi
+
+  Nöron                          Sonuç                                    Güven
+  -----------------------------  ---------------------------------------  ---------------------------------
+  DNg100 (menü 7)                6 bacak çalışır, yürüme                  Yüksek: gerçek sinekte deneyle
+                                                                          doğrulanmış (Pugliese 2025)
+  DNg97, DNb08 (menü 12)         6 bacak çalışır                          Yüksek: aynı makale
+  DNp45, DNbe003, DNg16,         bacaklar çalışır                         Orta: BANC makalesi çoğunu "yürüme"
+  DNpe027, DNg13 (menü 12)                                                grubuna koymuş
+  DNge025 / DNge022 (menü 8/12)  SADECE ön bacaklar -> temizlenme          Orta: mantıklı
+  MDN, DNp09 (menü 12)           bacaklar çalışmıyor                      Modelin eksiği: gerçek sinekte MDN
+                                                                          geri yürütür
+
+ÖZET: Bu modelde sineği yürüten en doğal şeyler DOKUNMA (karın/bacak), bazı GÖRSEL nesneler ve
+FEROMON kokusu. Meyve kokusu ve şeker yürütmüyor; şeker sadece yemeye yöneltiyor.
+
+TOPLU TARAMA DOSYALARI
+----------------------
+  ..\sonuc\dn_tarama.csv     464 inen nöron türünün her biri tek tek denendi (bacak kas tepkisi).
+  ..\sonuc\duyu_tarama.csv   282 duyu grubunun her biri tek tek denendi (yürütücü nöron + bacak tepkisi).
+
+BİLMEN GEREKENLER
+-----------------
+- Bu bir model. Sonuçlar "modelin tahmini"; gerçek sinekte laboratuvarda doğrulanmadıkça kesin değildir.
+- Taramada her duyu grubunun TAMAMI aynı anda güçlü uyarıldı (gerçekte bir dokunuş daha az nöronu
+  uyarır). Güçlü uyaran = güçlü tepki; doğal hayatta tepkiler daha zayıf olabilir.
+- Uyarım rastgele (Poisson) olduğu için her çalıştırmada sayılar biraz değişir. Bu normaldir.
+- Bu beyinde (BANC) gözlerin büyük kısmı eksik; görme sadece görsel dedektörlerle (LC, LPLC) denenebilir.
+- Program bilgisayarı ~3-4 GB bellek ve bir işlemci çekirdeği kullanır, kapatınca yük kalmaz.

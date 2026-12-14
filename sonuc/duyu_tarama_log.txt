@@ -1,0 +1,54 @@
+INFO       Cache size for target 'cython': 1114 MB.
+You can call clear_cache('cython') to delete all files from the cache or manually delete files in the 'C:\Users\<kullanici>\.cython\brian_extensions' directory. [brian2]
+izlenen yürütücü DN'ler: ['DNp45', 'DNg100', 'DNbe003', 'DNge035', 'DNg16', 'DNpe027', 'DNp52', 'DNg97', 'DNb08', 'DNde005', 'DNge042', 'DNge049', 'DNpe002', 'DNge050', 'DNge025']
+282 grup (bitmiş 0), kurulum 14 sn
+[1/282] duyu   antenna_olfactory_receptor_neuron        yürütücü  3.99 Hz | aktif bacak MN  43 | dön L/R 36.0/25.0 | 7 sn
+WARNING    'v' is an internal variable of group 'neurongroup', but also exists in the run namespace with the value array([   684,  10874,  14431,  53487,  54066,  62889,  74209,  94591,
+       122570, 133165]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'v' is an internal variable of group 'synapses_2', but also exists in the run namespace with the value array([   684,  10874,  14431,  53487,  54066,  62889,  74209,  94591,
+       122570, 133165]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'v' is an internal variable of group 'synapses_1', but also exists in the run namespace with the value array([   684,  10874,  14431,  53487,  54066,  62889,  74209,  94591,
+       122570, 133165]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+[3/282] duyu   interommatidial_bristle_neuron           yürütücü  0.00 Hz | aktif bacak MN  29 | dön L/R 0.0/0.0 | 6 sn
+[4/282] duyu   hind_leg_bristle_neuron                  yürütücü  0.58 Hz | aktif bacak MN  38 | dön L/R 0.0/1.0 | 6 sn
+[5/282] duyu   front_leg_bristle_neuron                 yürütücü  0.07 Hz | aktif bacak MN  43 | dön L/R 0.0/0.0 | 6 sn
+[6/282] duyu   middle_leg_bristle_neuron                yürütücü  5.16 Hz | aktif bacak MN  75 | dön L/R 47.0/40.0 | 6 sn
+[7/282] duyu   abdomen_bristle_neuron                   yürütücü 10.07 Hz | aktif bacak MN  63 | dön L/R 33.0/17.0 | 6 sn
+[10/282] duyu   haltere_campaniform_sensillum_neuron     yürütücü  2.00 Hz | aktif bacak MN  32 | dön L/R 53.0/36.0 | 6 sn
+[20/282] duyu   hind_leg_orphan_neuron                   yürütücü  0.36 Hz | aktif bacak MN  36 | dön L/R 17.0/16.0 | 6 sn
+[21/282] duyu   labellum_bristle_neuron                  yürütücü  0.07 Hz | aktif bacak MN  19 | dön L/R 0.0/0.0 | 6 sn
+[26/282] duyu   middle_leg_orphan_neuron                 yürütücü  0.31 Hz | aktif bacak MN  21 | dön L/R 19.0/15.0 | 6 sn
+[29/282] duyu   antenna_hygrosensory_receptor_neuron     yürütücü  1.91 Hz | aktif bacak MN  35 | dön L/R 51.0/41.0 | 6 sn
+[32/282] duyu   front_leg_hair_plate_neuron              yürütücü  0.00 Hz | aktif bacak MN  27 | dön L/R 0.0/0.0 | 6 sn
+[33/282] duyu   middle_leg_hair_plate_neuron             yürütücü  0.00 Hz | aktif bacak MN  22 | dön L/R 0.0/0.0 | 6 sn
+[35/282] duyu   hind_leg_hair_plate_neuron               yürütücü  0.00 Hz | aktif bacak MN  15 | dön L/R 0.0/0.0 | 6 sn
+[41/282] duyu   front_leg_hook_chordotonal_organ_neuron  yürütücü  0.00 Hz | aktif bacak MN   3 | dön L/R 0.0/0.0 | 6 sn
+[44/282] duyu   front_leg_claw_chordotonal_organ_neuron  yürütücü  0.00 Hz | aktif bacak MN  11 | dön L/R 0.0/0.0 | 6 sn
+[46/282] duyu   front_leg_campaniform_sensillum_neuron   yürütücü  0.00 Hz | aktif bacak MN  17 | dön L/R 0.0/0.0 | 6 sn
+[49/282] duyu   middle_leg_claw_chordotonal_organ_neuron yürütücü  0.00 Hz | aktif bacak MN  21 | dön L/R 0.0/0.0 | 6 sn
+[50/282] duyu   hind_leg_hook_chordotonal_organ_neuron   yürütücü  0.00 Hz | aktif bacak MN  14 | dön L/R 0.0/0.0 | 6 sn
+[52/282] duyu   middle_leg_hook_chordotonal_organ_neuron yürütücü  0.00 Hz | aktif bacak MN  10 | dön L/R 0.0/0.0 | 6 sn
+[54/282] duyu   front_leg_taste_bristle_tactile_neuron   yürütücü  0.00 Hz | aktif bacak MN  20 | dön L/R 0.0/0.0 | 6 sn
+[61/282] duyu   antenna_thermosensory_receptor_neuron    yürütücü  1.53 Hz | aktif bacak MN  29 | dön L/R 55.0/46.0 | 6 sn
+[71/282] duyu   middle_leg_chordotonal_organ_neuron      yürütücü  0.00 Hz | aktif bacak MN  11 | dön L/R 0.0/0.0 | 6 sn
+[81/282] duyu   front_leg_multidendritic_neuron          yürütücü  0.00 Hz | aktif bacak MN  13 | dön L/R 0.0/0.0 | 6 sn
+[96/282] koku   ORN_DA1                                  yürütücü  3.87 Hz | aktif bacak MN  35 | dön L/R 4.0/3.0 | 6 sn
+[97/282] koku   ORN_VA1v                                 yürütücü  1.67 Hz | aktif bacak MN  26 | dön L/R 0.0/3.0 | 6 sn
+[101/282] koku   ORN_V                                    yürütücü  0.98 Hz | aktif bacak MN  14 | dön L/R 48.0/37.0 | 6 sn
+[102/282] koku   ORN_VA6                                  yürütücü  0.47 Hz | aktif bacak MN  11 | dön L/R 0.0/2.0 | 6 sn
+[121/282] koku   ORN_VM5v                                 yürütücü  0.00 Hz | aktif bacak MN   0 | dön L/R 0.0/0.0 | 6 sn
+[141/282] koku   ORN_VC2                                  yürütücü  0.00 Hz | aktif bacak MN   0 | dön L/R 0.0/0.0 | 6 sn
+[152/282] gorsel LLPC2                                    yürütücü  0.00 Hz | aktif bacak MN  11 | dön L/R 0.0/0.0 | 6 sn
+[153/282] gorsel LLPC1                                    yürütücü  2.27 Hz | aktif bacak MN  45 | dön L/R 57.0/50.0 | 6 sn
+[157/282] gorsel LC18                                     yürütücü  4.59 Hz | aktif bacak MN  53 | dön L/R 41.0/29.0 | 6 sn
+[161/282] gorsel LC9                                      yürütücü  3.53 Hz | aktif bacak MN  45 | dön L/R 40.0/34.0 | 6 sn
+[171/282] gorsel LPLC4                                    yürütücü  0.40 Hz | aktif bacak MN  33 | dön L/R 0.0/0.0 | 6 sn
+[181/282] gorsel LCe03                                    yürütücü  0.00 Hz | aktif bacak MN   0 | dön L/R 0.0/0.0 | 6 sn
+[189/282] gorsel LC31a                                    yürütücü  6.07 Hz | aktif bacak MN  60 | dön L/R 11.0/14.0 | 6 sn
+[201/282] gorsel MeTu2a                                   yürütücü  0.00 Hz | aktif bacak MN   0 | dön L/R 0.0/0.0 | 6 sn
+[204/282] gorsel LPTe01                                   yürütücü  1.24 Hz | aktif bacak MN  11 | dön L/R 52.0/34.0 | 6 sn
+[221/282] gorsel MeMe_e02                                 yürütücü  0.00 Hz | aktif bacak MN   0 | dön L/R 0.0/0.0 | 6 sn
+[241/282] gorsel LT53,PLP098                              yürütücü  0.00 Hz | aktif bacak MN   0 | dön L/R 0.0/0.0 | 6 sn
+[261/282] gorsel aMe1                                     yürütücü  0.00 Hz | aktif bacak MN   0 | dön L/R 0.0/0.0 | 6 sn
+[281/282] gorsel MTe38                                    yürütücü  0.00 Hz | aktif bacak MN   0 | dön L/R 0.0/0.0 | 6 sn
+bitti, toplam 1652 sn

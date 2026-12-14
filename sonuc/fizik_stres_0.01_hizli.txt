@@ -1,0 +1,7 @@
+  tarsus sönüm 0.01, tohum 11: 5 sn, çökme 0, (152 sn sürdü)
+  tarsus sönüm 0.01, tohum 12: 5 sn, çökme 0, (157 sn sürdü)
+  tarsus sönüm 0.01, tohum 13: 5 sn, çökme 0, (156 sn sürdü)
+  tarsus sönüm 0.01, tohum 14: 5 sn, çökme 0, (157 sn sürdü)
+  tarsus sönüm 0.01, tohum 15: 5 sn, çökme 0, (144 sn sürdü)
+  tarsus sönüm 0.01, tohum 16: 5 sn, çökme 0, (127 sn sürdü)
+tarsus sönüm 0.01: toplam çökme 0 / 30 sn | yürürken ort hız 8.2 mm/s

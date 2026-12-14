@@ -1,0 +1,17 @@
+INFO       Cache size for target 'cython': 1059 MB.
+You can call clear_cache('cython') to delete all files from the cache or manually delete files in the 'C:\Users\<kullanici>\.cython\brian_extensions' directory. [brian2]
+beyin kuruluyor...
+{'seker': 32, 'aci': 42, 'su': 30, 'toz': 187, 'ses': 387} {'yeme': 58, 'anten': 10, 'kacis': 2, 'geri': 4, 'ileri': 2, 'donL': 2, 'donR': 2}
+beyin hazır
+ 0.00s  Bastığı yer: boş zemin  →  Geziniyor (hazır kural)   {"yeme": 0.0, "anten": 0.0, "kacis": 0.0, "geri": 0.0, "ileri": 0.0, "donL": 0.0, "donR": 0.0}
+... 0.0s / 15.0s  (2 sn geçti)
+ 0.70s  Bastığı yer: Şeker  →  DURDU · yiyor/içiyor (beyin kararı)   {"yeme": 5.9, "anten": 0.0, "kacis": 0.0, "geri": 0.0, "ileri": 0.0, "donL": 0.0, "donR": 0.0}
+... 1.0s / 15.0s  (51 sn geçti)
+ 1.84s  Bastığı yer: Şeker  →  Geziniyor (hazır kural)   {"yeme": 0.3, "anten": 0.0, "kacis": 0.0, "geri": 0.0, "ileri": 0.0, "donL": 0.0, "donR": 0.0}
+ 1.88s  Bastığı yer: Şeker  →  DURDU · yiyor/içiyor (beyin kararı)   {"yeme": 2.8, "anten": 0.0, "kacis": 0.0, "geri": 0.0, "ileri": 0.0, "donL": 0.0, "donR": 0.0}
+... 2.0s / 15.0s  (106 sn geçti)
+ 2.02s  Bastığı yer: Şeker  →  Geziniyor (hazır kural)   {"yeme": 1.0, "anten": 0.0, "kacis": 0.0, "geri": 0.0, "ileri": 0.0, "donL": 0.0, "donR": 0.0}
+ 2.22s  Bastığı yer: Şeker  →  DURDU · yiyor/içiyor (beyin kararı)   {"yeme": 2.8, "anten": 0.0, "kacis": 0.0, "geri": 0.0, "ileri": 0.0, "donL": 0.0, "donR": 0.0}
+ 2.32s  Bastığı yer: Şeker  →  Geziniyor (hazır kural)   {"yeme": 0.2, "anten": 0.0, "kacis": 0.0, "geri": 0.0, "ileri": 0.0, "donL": 0.0, "donR": 0.0}
+... 3.0s / 15.0s  (167 sn geçti)
+... 4.0s / 15.0s  (222 sn geçti)

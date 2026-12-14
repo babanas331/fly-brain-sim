@@ -1,0 +1,29 @@
+INFO       Cache size for target 'cython': 1114 MB.
+You can call clear_cache('cython') to delete all files from the cache or manually delete files in the 'C:\Users\<kullanici>\.cython\brian_extensions' directory. [brian2]
+ağ: 162733 nöron, 13437777 bağlantı, kurulum 9 sn
+taranacak DN türü: 464 (bitmiş 8)
+WARNING    'v' is an internal variable of group 'neurongroup', but also exists in the run namespace with the value array([  4383,   7781,   9152, ..., 149411, 152490, 155813]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'v' is an internal variable of group 'synapses_2', but also exists in the run namespace with the value array([  4383,   7781,   9152, ..., 149411, 152490, 155813]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'v' is an internal variable of group 'synapses_1', but also exists in the run namespace with the value array([  4383,   7781,   9152, ..., 149411, 152490, 155813]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+[12/464] DNge025    bacak ort   2.12 Hz | aktif MN  38 | ritim 0.05 | sol-sağ -0.25 | 6.5 sn
+[26/464] DNg36_b    bacak ort   0.00 Hz | aktif MN   0 | ritim 0.00 | sol-sağ +0.00 | 5.9 sn
+[51/464] DNbe002    bacak ort   0.13 Hz | aktif MN   4 | ritim 0.04 | sol-sağ +0.86 | 5.9 sn
+[76/464] DNge090    bacak ort   0.00 Hz | aktif MN   0 | ritim 0.00 | sol-sağ +0.00 | 6.4 sn
+[92/464] DNge035    bacak ort   2.22 Hz | aktif MN  67 | ritim 0.22 | sol-sağ +0.10 | 6.9 sn
+[101/464] DNbe004    bacak ort   0.00 Hz | aktif MN   0 | ritim 0.00 | sol-sağ +0.00 | 6.1 sn
+[126/464] DNge174    bacak ort   0.00 Hz | aktif MN   0 | ritim 0.00 | sol-sağ +0.00 | 5.9 sn
+[151/464] DNpe032    bacak ort   0.00 Hz | aktif MN   0 | ritim 0.00 | sol-sağ +0.00 | 5.8 sn
+[176/464] DNg15      bacak ort   0.17 Hz | aktif MN   5 | ritim 0.05 | sol-sağ +0.52 | 5.8 sn
+[198/464] DNp45      bacak ort   2.16 Hz | aktif MN  80 | ritim 0.29 | sol-sağ -0.08 | 6.1 sn
+[201/464] DNg48      bacak ort   0.48 Hz | aktif MN  10 | ritim 0.08 | sol-sağ +0.20 | 5.9 sn
+[226/464] DNge076    bacak ort   0.00 Hz | aktif MN   0 | ritim 0.00 | sol-sağ +0.00 | 5.9 sn
+[251/464] DNbe005    bacak ort   0.00 Hz | aktif MN   0 | ritim 0.00 | sol-sağ +0.00 | 5.8 sn
+[276/464] DNpe027    bacak ort   0.76 Hz | aktif MN  53 | ritim 0.24 | sol-sağ +0.30 | 6.0 sn
+[301/464] DNa10      bacak ort   0.00 Hz | aktif MN   0 | ritim 0.00 | sol-sağ +0.00 | 6.0 sn
+[326/464] DNg47      bacak ort   0.48 Hz | aktif MN  24 | ritim 0.12 | sol-sağ +0.34 | 5.9 sn
+[351/464] DNg111     bacak ort   0.00 Hz | aktif MN   0 | ritim 0.00 | sol-sağ +0.00 | 6.1 sn
+[376/464] DNde006    bacak ort   0.00 Hz | aktif MN   0 | ritim 0.00 | sol-sağ +0.00 | 6.2 sn
+[401/464] DNg21      bacak ort   0.00 Hz | aktif MN   0 | ritim 0.00 | sol-sağ +0.00 | 6.3 sn
+[426/464] DNae004    bacak ort   0.00 Hz | aktif MN   0 | ritim 0.00 | sol-sağ +0.00 | 6.2 sn
+[451/464] DNge031    bacak ort   0.00 Hz | aktif MN   0 | ritim 0.00 | sol-sağ +0.00 | 6.3 sn
+bitti, toplam 2795 sn

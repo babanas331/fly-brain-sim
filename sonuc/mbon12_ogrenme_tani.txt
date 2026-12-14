@@ -1,0 +1,12 @@
+
+=== KC->MBON12 x1 ===
+  [önce] sirke: MBON12  2.0 Hz, dönüş +30.5 (±0.3), ileri  9.5 | kokusuz: MBON12  8.6 Hz, dönüş  +4.7 (±0.5), ileri  7.2
+  [sonra] sirke: MBON12  1.3 Hz, dönüş +31.0 (±0.5), ileri  9.9 | kokusuz: MBON12  7.7 Hz, dönüş  +4.6 (±0.4), ileri  7.4
+
+=== KC->MBON12 x3 ===
+  [önce] sirke: MBON12 12.2 Hz, dönüş +30.8 (±0.8), ileri  9.6 | kokusuz: MBON12 18.7 Hz, dönüş  +7.2 (±1.1), ileri  8.6
+  [sonra] sirke: MBON12  2.9 Hz, dönüş +29.7 (±0.7), ileri  9.7 | kokusuz: MBON12 14.7 Hz, dönüş  +6.2 (±1.0), ileri  8.5
+
+=== KC->MBON12 x6 ===
+  [önce] sirke: MBON12 29.7 Hz, dönüş +30.2 (±0.5), ileri  9.4 | kokusuz: MBON12 29.2 Hz, dönüş  +8.8 (±0.6), ileri  8.5
+  [sonra] sirke: MBON12  8.2 Hz, dönüş +29.7 (±0.6), ileri  9.7 | kokusuz: MBON12 24.1 Hz, dönüş  +8.0 (±0.6), ileri  8.9

@@ -1,0 +1,9 @@
+PPL1 bölmesi MBON'larından (26 nöron) ileri/dönüş DN'lerine en kısa yol: 1 atlama
+MBON'lar: dinlenme 11.2 Hz, sirkede 8.9 Hz
+
+katman 1 (yol üstünde 2 nöron): sirkede ateşleyen %50 | ort. zar -59.1 mV (eşik -45) | eşiğe uzaklık medyan 14.1 mV | MBON'lardan doğrudan itme medyan -0.64 mV
+   en çok MBON girdisi alanlar: DNa02 0Hz zar -66.6 itme -1.19; DNa02 47Hz zar -51.6 itme -0.10
+
+hedef DN'ler: sirkede 12.9 Hz, ort. zar -56.4 mV
+
+kokusuz dinlenmede ateşleyen (>0,5 Hz) nöron oranı: bütün beyin %7.2, merkez beyin %0.8 | merkez beyin ort. zar -52.1 mV

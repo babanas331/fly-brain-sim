@@ -1,0 +1,1 @@
+temizlenme: 187 nöron uyarýlýyor, süre 1000.0 ms

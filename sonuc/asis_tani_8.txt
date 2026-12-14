@@ -1,0 +1,26 @@
+taban 5: 2700513 bağlantı kaldı | ters çevrilen uyarıcı ALLN: 150 nöron
+kod\gpu_beyin.py:44: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\Context.cpp:855.)
+  W = torch.sparse_coo_tensor(ix, torch.from_numpy(w.astype(np.float32)), (self.N, self.N)).coalesce().to_sparse_csr()
+kod\gpu_beyin.py:44: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\SparseCsrTensorImpl.cpp:51.)
+  W = torch.sparse_coo_tensor(ix, torch.from_numpy(w.astype(np.float32)), (self.N, self.N)).coalesce().to_sparse_csr()
+ORN sayısı DC2 20, D 31, DA1 126 | PPL1 16 | KC 5177 | MBON 96
+PPL1 bölmesi MBON türleri: ['MBON04', 'MBON11', 'MBON12', 'MBON13', 'MBON14', 'MBON16', 'MBON18', 'MBON28', 'MBON30', 'MBON31', 'MBON32', 'MBON33', 'MBON35']
+
+=== Asis ayarı: PN->KC x8.0, taban 5, gürültü 0.0 mV, 10 tekrar ===
+  [önce] DC2      KC katılımı % 5.9 | hedef MBON   5.1 Hz, bütün MBON   3.7 | ileri  0.00 dönüş +0.00 MDN  0.00 | bütün DN ort  0.00 Hz
+  [önce] D        KC katılımı % 5.3 | hedef MBON   3.1 Hz, bütün MBON   2.6 | ileri  4.11 dönüş +6.00 MDN  0.00 | bütün DN ort  0.15 Hz
+  [önce] kokusuz  KC katılımı % 0.0 | hedef MBON   0.0 Hz, bütün MBON   0.0 | ileri  0.00 dönüş +0.00 MDN  0.00 | bütün DN ort  0.00 Hz
+kod\asis_tani.py:99: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  hm = torch.zeros(N, dtype=torch.bool, device="cuda"); hm[torch.as_tensor(hedef_mbon, device="cuda")] = True
+
+--- kol: PPL1 bölmesi MBON'ları | 7943 KC->MBON bağlantısı | PPL1 88 Hz | ağırlık 16138 -> 15790
+  [sonra] DC2      KC katılımı % 5.8 | hedef MBON   0.0 Hz, bütün MBON   2.0 | ileri  0.00 dönüş +0.00 MDN  0.00 | bütün DN ort  0.00 Hz
+  [sonra] D        KC katılımı % 5.3 | hedef MBON   2.7 Hz, bütün MBON   2.5 | ileri  4.78 dönüş +5.50 MDN  0.00 | bütün DN ort  0.18 Hz
+  [sonra] kokusuz  KC katılımı % 0.0 | hedef MBON   0.0 Hz, bütün MBON   0.0 | ileri  0.00 dönüş +0.00 MDN  0.00 | bütün DN ort  0.00 Hz
+  DC2'de en çok değişen inen nöron türleri (Hz): DN1-l 0.0->0.0; DN1a 0.0->0.0; DN1pA 0.0->0.0; DN1pB 0.0->0.0; DNa01 0.0->0.0; DNa02 0.0->0.0; DNa03 0.0->0.0; DNa04 0.0->0.0
+
+--- kol: bütün MBON'lar (üst sınır) | 21438 KC->MBON bağlantısı | PPL1 88 Hz | ağırlık 46731 -> 45565
+  [sonra] DC2      KC katılımı % 5.8 | hedef MBON   0.0 Hz, bütün MBON   0.1 | ileri  0.00 dönüş +0.00 MDN  0.00 | bütün DN ort  0.00 Hz
+  [sonra] D        KC katılımı % 5.3 | hedef MBON   2.8 Hz, bütün MBON   2.5 | ileri  5.72 dönüş +7.17 MDN  0.00 | bütün DN ort  0.22 Hz
+  [sonra] kokusuz  KC katılımı % 0.0 | hedef MBON   0.0 Hz, bütün MBON   0.0 | ileri  0.00 dönüş +0.00 MDN  0.00 | bütün DN ort  0.00 Hz
+  DC2'de en çok değişen inen nöron türleri (Hz): DN1-l 0.0->0.0; DN1a 0.0->0.0; DN1pA 0.0->0.0; DN1pB 0.0->0.0; DNa01 0.0->0.0; DNa02 0.0->0.0; DNa03 0.0->0.0; DNa04 0.0->0.0

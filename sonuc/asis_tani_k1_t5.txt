@@ -1,0 +1,23 @@
+taban 5: 2700513 bağlantı kaldı | ters çevrilen uyarıcı ALLN: 150 nöron
+ORN sayısı DC2 20, D 31, DA1 126 | PPL1 16 | KC 5177 | MBON 96
+PPL1 bölmesi MBON türleri: ['MBON04', 'MBON11', 'MBON12', 'MBON13', 'MBON14', 'MBON16', 'MBON18', 'MBON28', 'MBON30', 'MBON31', 'MBON32', 'MBON33', 'MBON35']
+
+=== Asis ayarı: eşleştirilen karisim, PN->KC x1.0, taban 5, gürültü 0.0 mV, 10 tekrar ===
+  [önce] DC2      KC katılımı % 0.0 | hedef MBON   0.0 Hz, bütün MBON   0.0 | ileri  0.00 dönüş +0.00 MDN  0.00 | bütün DN ort  0.00 Hz
+  [önce] D        KC katılımı % 0.0 | hedef MBON   0.0 Hz, bütün MBON   0.0 | ileri  0.00 dönüş +0.00 MDN  0.00 | bütün DN ort  0.00 Hz
+  [önce] karışım  KC katılımı % 0.1 | hedef MBON   0.0 Hz, bütün MBON   0.0 | ileri  0.00 dönüş +0.00 MDN  0.00 | bütün DN ort  0.00 Hz
+  [önce] kokusuz  KC katılımı % 0.0 | hedef MBON   0.0 Hz, bütün MBON   0.0 | ileri  0.00 dönüş +0.00 MDN  0.00 | bütün DN ort  0.00 Hz
+
+--- kol: PPL1 bölmesi MBON'ları | 7943 KC->MBON bağlantısı | PPL1 87 Hz | ağırlık 16138 -> 16137
+  [sonra] DC2      KC katılımı % 0.0 | hedef MBON   0.0 Hz, bütün MBON   0.0 | ileri  0.00 dönüş +0.00 MDN  0.00 | bütün DN ort  0.00 Hz
+  [sonra] D        KC katılımı % 0.0 | hedef MBON   0.0 Hz, bütün MBON   0.0 | ileri  0.00 dönüş +0.00 MDN  0.00 | bütün DN ort  0.00 Hz
+  [sonra] karışım  KC katılımı % 0.1 | hedef MBON   0.0 Hz, bütün MBON   0.0 | ileri  0.00 dönüş +0.00 MDN  0.00 | bütün DN ort  0.00 Hz
+  [sonra] kokusuz  KC katılımı % 0.0 | hedef MBON   0.0 Hz, bütün MBON   0.0 | ileri  0.00 dönüş +0.00 MDN  0.00 | bütün DN ort  0.00 Hz
+  karışım'da en çok değişen inen nöron türleri (Hz): DN1-l 0.0->0.0; DN1a 0.0->0.0; DN1pA 0.0->0.0; DN1pB 0.0->0.0; DNa01 0.0->0.0; DNa02 0.0->0.0; DNa03 0.0->0.0; DNa04 0.0->0.0
+
+--- kol: bütün MBON'lar (üst sınır) | 21438 KC->MBON bağlantısı | PPL1 88 Hz | ağırlık 46731 -> 46729
+  [sonra] DC2      KC katılımı % 0.0 | hedef MBON   0.0 Hz, bütün MBON   0.0 | ileri  0.00 dönüş +0.00 MDN  0.00 | bütün DN ort  0.00 Hz
+  [sonra] D        KC katılımı % 0.0 | hedef MBON   0.0 Hz, bütün MBON   0.0 | ileri  0.00 dönüş +0.00 MDN  0.00 | bütün DN ort  0.00 Hz
+  [sonra] karışım  KC katılımı % 0.1 | hedef MBON   0.0 Hz, bütün MBON   0.0 | ileri  0.00 dönüş +0.00 MDN  0.00 | bütün DN ort  0.00 Hz
+  [sonra] kokusuz  KC katılımı % 0.0 | hedef MBON   0.0 Hz, bütün MBON   0.0 | ileri  0.00 dönüş +0.00 MDN  0.00 | bütün DN ort  0.00 Hz
+  karışım'da en çok değişen inen nöron türleri (Hz): DN1-l 0.0->0.0; DN1a 0.0->0.0; DN1pA 0.0->0.0; DN1pB 0.0->0.0; DNa01 0.0->0.0; DNa02 0.0->0.0; DNa03 0.0->0.0; DNa04 0.0->0.0

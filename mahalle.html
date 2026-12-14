@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sinek Mahallesi</title>
+<style>
+:root{color-scheme:dark;--bg:#0b0f17;--panel:#121826;--line:#243049;--text:#e6ebf5;--muted:#9aa7bf;--accent:#5ac8fa;--hot:#ffe17a;--s1:#5ac8fa;--s2:#ff963c}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--text);font:15px/1.45 system-ui,"Segoe UI",Roboto,sans-serif;display:flex;flex-direction:column}
+header{display:flex;align-items:baseline;gap:14px;padding:12px 18px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+h1{font-size:19px;margin:0}
+.sub{color:var(--muted);font-size:13px}
+#live{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--muted)}
+#live i{width:9px;height:9px;border-radius:50%;background:#555;display:inline-block}
+#live.on i{background:#3ddc97;box-shadow:0 0 8px #3ddc97}
+main{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr}
+.col{position:relative;min-height:0;border-right:1px solid var(--line);display:flex;flex-direction:column;overflow:hidden}
+.col h2{position:absolute;left:12px;top:8px;margin:0;font-size:14px;background:#0b0f17cc;padding:3px 9px;border-radius:6px;z-index:2}
+#wbox{position:relative;flex:1;min-height:0;background:#000}
+#world{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.etiket{position:absolute;transform:translate(-50%,-100%);font-size:12px;font-weight:700;padding:1px 7px;border-radius:999px;color:#06121c;pointer-events:none;white-space:nowrap;z-index:3}
+#cv{width:100%;flex:1;min-height:0;touch-action:none;cursor:grab;background:radial-gradient(ellipse at center,#0f1626 0%,#080b12 75%)}
+.hint{position:absolute;right:12px;top:10px;font-size:12px;color:var(--muted);background:#0b0f17cc;padding:3px 8px;border-radius:6px}
+footer{border-top:1px solid var(--line);padding:10px 18px;display:grid;grid-template-columns:1.2fr 1fr;gap:18px;background:var(--panel)}
+.st{font-weight:600;font-size:15px}
+.st b{display:inline-block;min-width:68px}
+.meta{color:var(--muted);font-size:13px;margin-top:4px}
+.bars{display:grid;grid-template-columns:110px 1fr 60px;gap:3px 10px;font-size:13px;align-items:center}
+.track{height:9px;background:#0c1220;border-radius:5px;overflow:hidden}
+.fill{height:100%;border-radius:5px;background:var(--accent);transition:width .25s}
+.fill.red{background:#ff5d73}
+.v{color:var(--muted);text-align:right}
+.note{font-size:12px;color:var(--muted);margin-top:6px}
+header button{background:#1b2333;color:var(--text);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;cursor:pointer}
+#run.go{background:#1f6f4a;border-color:#3ddc97;color:#fff;font-weight:600}
+#rec.on{background:#ff3b5c;border-color:#ff3b5c;color:#fff;font-weight:600}
+header button:disabled{opacity:.5;cursor:wait}
+#secim{display:flex;gap:6px}
+#secim button{border-radius:8px;padding:5px 12px;font-weight:600}
+#secim button.on{color:#06121c}
+#panel{display:grid;grid-template-columns:1.3fr 1.2fr 1fr;gap:16px;padding:10px 18px 14px;border-top:1px solid var(--line);background:var(--panel)}
+#panel .ttl{font-weight:600;font-size:14px;margin-bottom:6px}
+#panel .row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+#panel button{background:#1b2333;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:6px 11px;font-size:13px;cursor:pointer}
+#panel button:hover{border-color:var(--accent)}
+#panel button.on{background:var(--accent);color:#06121c;border-color:var(--accent);font-weight:600}
+#panel button i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+#panel .dirs button{padding:4px 8px;min-width:32px}
+#world.placing{cursor:crosshair}
+@media (max-width:900px){#panel{grid-template-columns:1fr}html,body{height:auto}body{display:block}main{grid-template-columns:1fr;grid-auto-rows:45vh}footer{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Sinek Mahallesi</h1>
+  <span class="sub">Her sinek kendi beyniyle: kural yok, sadece nöronlar</span>
+  <span id="live"><i></i><span id="livetxt">bağlanıyor…</span></span>
+  <span style="flex:1"></span>
+  <span class="sub" id="rectxt"></span>
+  <button id="rec" type="button">● Kaydı başlat</button>
+  <button id="run" type="button">■ Dünyayı durdur</button>
+</header>
+<main>
+  <div class="col"><div id="wbox"><img id="world" alt="Sineklerin yaşadığı yapay dünya"><div id="etiketler"></div></div></div>
+  <div class="col"><h2 id="bbaslik">Canlı beyin · 139 bin nöron</h2><span class="hint">Sürükle: döndür · Tekerlek: yakınlaştır</span><canvas id="cv"></canvas></div>
+</main>
+<footer>
+  <div>
+    <div id="durumlar"></div>
+    <div class="meta" id="meta"></div>
+    <div class="note">Her sineğin beyni ayrı ve aynı anda çalışıyor (ekran kartı). Birbirlerini gözleriyle görürler; çarpışırlarsa ve karnına değerse dokunma hissederler. <span style="color:#fff">■</span> uyarılan duyu nöronu · <span style="color:#ffd250">■</span> şu an ateşleyen · <span style="color:#ff5dc8">■</span> kas komutu</div>
+  </div>
+  <div>
+    <div class="row" style="display:flex;gap:10px;align-items:center;margin-bottom:6px"><span class="sub">Beynini göster:</span><span id="secim"></span></div>
+    <div class="bars" id="bars"></div>
+  </div>
+</footer>
+<section id="panel">
+  <div class="grp">
+    <div class="ttl">Ortamı yönet <span class="sub" id="toolhint">Bir araç seç, sonra dünyada bir yere tıkla</span></div>
+    <div class="row">
+      <button class="tool" data-tool="seker"><i style="background:#ff9628"></i>Şeker (kokulu)</button>
+      <button class="tool" data-tool="aci"><i style="background:#be6eff"></i>Acı</button>
+      <button class="tool" data-tool="su"><i style="background:#3c8cff"></i>Su</button>
+      <button class="tool" data-tool="sil">✕ Sil</button>
+      <button id="temizle" type="button">Hepsini kaldır</button>
+    </div>
+  </div>
+  <div class="grp">
+    <div class="ttl">Rüzgâr <span class="sub" id="windinfo"></span></div>
+    <div class="row">
+      <button id="windbtn" type="button">Rüzgârı aç</button>
+      <span class="dirs" id="dirs"></span>
+      <label class="sub">Güç <input type="range" id="windpow" min="0.1" max="1" step="0.1" value="0.6"></label>
+    </div>
+  </div>
+  <div class="grp">
+    <div class="ttl">Açlık · <span id="aclikad">Sinek 1</span> <span class="sub" id="aclikinfo">Davranışı zorlamaz; tat ve koku nöronlarının hassasiyetini değiştirir.</span></div>
+    <div class="row"><span class="sub">Tok</span><input type="range" id="aclik" min="0" max="100" step="5" value="70" style="flex:1;min-width:120px"><span class="sub">Çok aç</span><span class="v" id="aclikv" style="min-width:48px;text-align:right">%70</span></div>
+  </div>
+  <div class="grp">
+    <div class="ttl">Dokunma · <span id="dokunad">Sinek 1</span> <span class="sub" id="dokuninfo">Seçili sineğin karnına yarım saniye dokunur.</span></div>
+    <div class="row"><button id="dokunbtn" type="button">☝ Karnına dokun</button></div>
+  </div>
+  <div class="grp">
+    <div class="ttl">Feromon · <span id="feromonad">Sinek 1</span> <span class="sub" id="feromoninfo">Her dişi sinek (Z)-4-undecenal yayar; öteki sinek bunu antenleriyle koklar (ORN_D).</span></div>
+    <div class="row"><button id="cvabtn" type="button">Çiftleşmiş değil</button><span class="sub">Çiftleşmiş dişi erkekten aldığı cVA'yı da yayar (ORN_DA1/DL3).</span></div>
+  </div>
+  <div class="grp">
+    <div class="ttl">Ev <span class="sub">Kapısı sağ tarafta. İçeri giren sinek rüzgâr hissetmez.</span></div>
+    <div class="row"><button id="evbtn" type="button">Evi kaldır</button><span class="sub" id="evinfo"></span></div>
+  </div>
+</section>
+
+<script>
+(async function(){
+"use strict";
+const $=id=>document.getElementById(id);
+const D = await (await fetch("beyin_veri.json")).json();
+const N=D.n;
+function b64(s){const b=atob(s),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return u;}
+const pos=new Int16Array(b64(D.pos).buffer);
+const cv=$("cv"), ctx=cv.getContext("2d");
+let W=0,H=0,dpr=1,img,buf,u32,dirty=true;
+const view={yaw:0,pitch:0,zoom:1,auto:true};
+const SX=new Int32Array(N),SY=new Int32Array(N);
+function resize(){dpr=Math.min(devicePixelRatio||1,2);const r=cv.getBoundingClientRect();W=Math.max(50,Math.round(r.width*dpr));H=Math.max(50,Math.round(r.height*dpr));cv.width=W;cv.height=H;img=ctx.createImageData(W,H);buf=img.data;u32=new Uint32Array(buf.buffer);dirty=true;}
+addEventListener("resize",()=>{resize();etiketle();});
+let B={fired:[],motor:[],stim:[]};
+let flash=new Float32Array(N);
+const BG=(255<<24)|(0x12<<16)|(0x0b<<8)|0x08;
+function block(i,r,g,b,s){const x0=SX[i]-(s>>1),y0=SY[i]-(s>>1),c=(255<<24)|(b<<16)|(g<<8)|r;for(let y=0;y<s;y++){const py=y0+y;if(py<0||py>=H)continue;for(let x=0;x<s;x++){const px=x0+x;if(px<0||px>=W)continue;u32[py*W+px]=c;}}}
+function draw(){
+  const cx=W/2,cy=H/2,Sc=Math.min(W/17400,H/9200)*view.zoom*1.2;
+  const a=Math.cos(view.yaw),b=Math.sin(view.yaw),c=Math.cos(view.pitch),d=Math.sin(view.pitch);
+  u32.fill(BG);
+  for(let i=0;i<N;i++){
+    const x=pos[3*i],y=pos[3*i+1],z=pos[3*i+2];
+    const x1=x*a+z*b,z1=-x*b+z*a,y2=y*c-z1*d,z2=y*d+z1*c;
+    const px=(cx+x1*Sc)|0,py=(cy+y2*Sc)|0; SX[i]=px;SY[i]=py;
+    if(px<0||py<0||px>=W||py>=H)continue;
+    let f=0.55-z2/16000; f=f<0.25?0.25:f>1?1:f; const k=58*f,o=(py*W+px)*4;
+    buf[o]+=k*0.6;buf[o+1]+=k*0.75;buf[o+2]+=k;
+  }
+  const s=Math.max(2,Math.round(2*dpr));
+  for(let i=0;i<N;i++){ const v=flash[i]; if(v<0.05) continue; block(i,255,(140+80*v)|0,(40+40*v)|0,v>0.6?s+1:s); }
+  (B.stim||[]).forEach(i=>block(i,255,255,255,s+1));
+  (B.motor||[]).forEach(i=>block(i,255,93,200,s+4));
+  ctx.putImageData(img,0,0);
+}
+let drag=null;
+cv.addEventListener("pointerdown",e=>{cv.setPointerCapture(e.pointerId);drag={x:e.clientX,y:e.clientY};view.auto=false;});
+cv.addEventListener("pointermove",e=>{if(!drag)return;view.yaw+=(e.clientX-drag.x)*0.008;view.pitch=Math.max(-1.55,Math.min(1.55,view.pitch+(e.clientY-drag.y)*0.008));drag.x=e.clientX;drag.y=e.clientY;dirty=true;});
+cv.addEventListener("pointerup",()=>drag=null);
+cv.addEventListener("wheel",e=>{e.preventDefault();view.zoom=Math.max(0.5,Math.min(12,view.zoom*(e.deltaY<0?1.12:1/1.12)));dirty=true;},{passive:false});
+const BARS=[["ileri","İleri (DNg100/97…)",0],["donL","Sola dön",0],["donR","Sağa dön",0],["geri","Geri (MDN)",1],["kacis","Kaçış (DNp01)",1],["yeme","Yeme kasları",1],["anten","Anten kasları",1]];
+$("bars").innerHTML=BARS.map(([k,l,red])=>`<span>${l}</span><span class="track"><span class="fill ${red?'red':''}" id="b_${k}" style="display:block;width:0%"></span></span><span class="v" id="v_${k}">0 Hz</span>`).join("");
+
+let secili=0, sinekSayi=0, renk=["#5ac8fa","#ff963c","#78dc78"], son=null;
+function rgb(c){return Array.isArray(c)?`rgb(${c[0]},${c[1]},${c[2]})`:c;}
+function secimCiz(){
+  $("secim").innerHTML=[...Array(sinekSayi).keys()].map(i=>`<button type="button" data-i="${i}" class="${i===secili?'on':''}" style="${i===secili?`background:${renk[i]};border-color:${renk[i]}`:`border-color:${renk[i]};color:${renk[i]}`}">Sinek ${i+1}</button>`).join("");
+  document.querySelectorAll("#secim button").forEach(b=>b.addEventListener("click",()=>{secili=+b.dataset.i;flash.fill(0);secimCiz();aclikSent=0;goster(son,true);}));
+  $("aclikad").textContent=$("dokunad").textContent=$("feromonad").textContent=`Sinek ${secili+1}`;
+  $("bbaslik").innerHTML=`Sinek ${secili+1}'in canlı beyni · 139 bin nöron`; $("bbaslik").style.color=renk[secili];
+}
+function etiketle(){
+  if(!son||!son.cam) return;
+  const im=$("world"), box=$("wbox").getBoundingClientRect(), nw=im.naturalWidth||son.cam.W, nh=im.naturalHeight||son.cam.H;
+  const sc=Math.min(box.width/nw, box.height/nh), ox=(box.width-nw*sc)/2, oy=(box.height-nh*sc)/2, cm=son.cam;
+  $("etiketler").innerHTML=(son.sinekler||[]).map((s,i)=>{
+    const px=(cm.W/2+(s.fly[0]-cm.x)*cm.pxmm)*(nw/cm.W)*sc+ox, py=(cm.H/2-(s.fly[1]-cm.y)*cm.pxmm)*(nh/cm.H)*sc+oy-18;
+    return `<span class="etiket" style="left:${px}px;top:${py}px;background:${renk[i]}">${i+1}</span>`;}).join("");
+}
+let lastT=-1, recOn=false, pending=false, runState="?";
+async function post(url, body){ return fetch(url,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body||{})}); }
+$("rec").addEventListener("click", async ()=>{ pending=true; $("rec").disabled=true; $("rec").textContent=!recOn?"Kayıt başlatılıyor…":"Kayıt durduruluyor…"; try{ await post("mahalle/kontrol",{kayit:!recOn}); }catch(e){} setTimeout(()=>{pending=false;},4000); });
+$("run").addEventListener("click", async ()=>{
+  const b=$("run"); pending=true; b.disabled=true;
+  if(runState==="calisiyor"||runState==="basliyor"){ b.textContent="Durduruluyor…"; try{ await post("mahalle/kontrol",{dur:true}); }catch(e){} }
+  else { b.textContent="Başlatılıyor…"; try{ const r=await (await post("mahalle/baslat")).json(); if(r.durum&&r.durum.startsWith("önce")) $("livetxt").textContent=r.durum; }catch(e){} }
+  setTimeout(()=>{pending=false;},4000);
+});
+function setRun(state){
+  runState=state;
+  const txt={calisiyor:"canlı", basliyor:"beyinler kuruluyor…", durdu:"dünya durdu"}[state];
+  $("live").className = state==="calisiyor" ? "on" : ""; if(!$("livetxt").textContent.startsWith("önce")||state!=="durdu") $("livetxt").textContent = txt;
+  if(!pending){
+    const b=$("run"), rb=$("rec");
+    b.disabled=false; b.textContent = state==="durdu" ? "▶ Dünyayı başlat" : "■ Dünyayı durdur"; b.className = state==="durdu" ? "go" : "";
+    rb.disabled = state!=="calisiyor"; rb.className = recOn ? "on" : ""; rb.textContent = recOn ? "■ Kaydı durdur" : "● Kaydı başlat";
+  }
+}
+/* ---------- ortam paneli ---------- */
+let tool=null, env=null, envSent=0, aclikSent=0;
+const DIRS=[[0,"→"],[45,"↗"],[90,"↑"],[135,"↖"],[180,"←"],[225,"↙"],[270,"↓"],[315,"↘"]];
+$("dirs").innerHTML=DIRS.map(([d,a])=>`<button type="button" data-dir="${d}" title="Rüzgâr ${a} yönüne esiyor">${a}</button>`).join("");
+function sendEnv(){ envSent=Date.now(); post("mahalle/kontrol",{ortam:env}).catch(()=>{}); drawEnvUI(); }
+function drawEnvUI(){
+  if(!env) return;
+  const w=env.ruzgar||{acik:false,yon:180,guc:0.6};
+  $("windbtn").textContent=w.acik?"Rüzgârı kapat":"Rüzgârı aç"; $("windbtn").className=w.acik?"on":"";
+  document.querySelectorAll("#dirs button").forEach(b=>b.className=(+b.dataset.dir===Math.round(w.yon))?"on":"");
+  $("windpow").value=w.guc;
+  $("evbtn").textContent=env.ev?"Evi kaldır":"Ev koy"; $("evbtn").className=env.ev?"":"on";
+  document.querySelectorAll(".tool").forEach(b=>b.className="tool"+(b.dataset.tool===tool?" on":""));
+  $("world").className = tool ? "placing" : "";
+  const n=t=>(env.items||[]).filter(i=>i.t===t).length;
+  $("toolhint").textContent = tool ? (tool==="sil"?"Silmek için öğenin üstüne tıkla":"Koymak için dünyada bir yere tıkla (her türden en fazla 6)") : `Şeker ${n("seker")} · Acı ${n("aci")} · Su ${n("su")}`;
+}
+document.querySelectorAll(".tool").forEach(b=>b.addEventListener("click",()=>{ tool = tool===b.dataset.tool ? null : b.dataset.tool; drawEnvUI(); }));
+$("temizle").addEventListener("click",()=>{ if(!env) return; env.items=[]; sendEnv(); });
+$("windbtn").addEventListener("click",()=>{ if(!env) return; env.ruzgar=Object.assign({yon:180,guc:0.6},env.ruzgar||{}); env.ruzgar.acik=!env.ruzgar.acik; sendEnv(); });
+document.querySelectorAll("#dirs button").forEach(b=>b.addEventListener("click",()=>{ if(!env) return; env.ruzgar=Object.assign({acik:true,guc:0.6},env.ruzgar||{}); env.ruzgar.yon=+b.dataset.dir; sendEnv(); }));
+$("windpow").addEventListener("change",e=>{ if(!env) return; env.ruzgar=Object.assign({acik:true,yon:180},env.ruzgar||{}); env.ruzgar.guc=+e.target.value; sendEnv(); });
+$("evbtn").addEventListener("click",()=>{ if(!env) return; env.ev=!env.ev; sendEnv(); });
+$("aclik").addEventListener("input",e=>{ $("aclikv").textContent="%"+e.target.value; });
+$("aclik").addEventListener("change",e=>{ aclikSent=Date.now(); post("mahalle/kontrol",{aclik:(+e.target.value)/100,sinek:`sinek${secili+1}`}).catch(()=>{}); $("aclikinfo").textContent="Açlık ayarı gönderildi…"; });
+$("dokunbtn").addEventListener("click",()=>{ if(runState!=="calisiyor") return; post("mahalle/kontrol",{dokun:`sinek${secili+1}`}).catch(()=>{}); $("dokunbtn").className="on"; $("dokuninfo").textContent="Dokunma isteği gönderildi…"; });
+let cvaSent=0, cvaIstek=null;
+$("cvabtn").addEventListener("click",()=>{ const s=son&&son.sinekler&&son.sinekler[secili]; const yeni=!(cvaIstek!==null&&Date.now()-cvaSent<6000?cvaIstek:(s&&s.cva)); cvaIstek=yeni; cvaSent=Date.now();
+  post("mahalle/kontrol",{cva:yeni,sinek:`sinek${secili+1}`}).catch(()=>{}); cvaCiz(yeni); });
+function cvaCiz(v){ $("cvabtn").textContent=v?"Çiftleşmiş · cVA taşıyor":"Çiftleşmiş değil"; $("cvabtn").className=v?"on":""; }
+$("world").addEventListener("click",e=>{
+  if(!tool||!env||!son||!son.cam) return;
+  const cm=son.cam, im=$("world"), r=im.getBoundingClientRect(), nw=im.naturalWidth||cm.W, nh=im.naturalHeight||cm.H;
+  const sc=Math.min(r.width/nw, r.height/nh), ox=(r.width-nw*sc)/2, oy=(r.height-nh*sc)/2;
+  const px=(e.clientX-r.left-ox)/sc*(cm.W/nw), py=(e.clientY-r.top-oy)/sc*(cm.H/nh);
+  if(px<0||py<0||px>cm.W||py>cm.H) return;
+  const x=+(cm.x+(px-cm.W/2)/cm.pxmm).toFixed(2), y=+(cm.y-(py-cm.H/2)/cm.pxmm).toFixed(2);
+  env.items=env.items||[];
+  if(tool==="sil"){ let bi=-1,bd=4; env.items.forEach((it,i)=>{const d=(it.x-x)**2+(it.y-y)**2; if(d<bd){bd=d;bi=i;}}); if(bi>=0) env.items.splice(bi,1); else return; }
+  else { if(env.items.filter(i=>i.t===tool).length>=6){ $("toolhint").textContent="Bu türden en fazla 6 tane olabilir"; return; } env.items.push({t:tool,x,y}); }
+  sendEnv();
+});
+function goster(st, yeni){
+  if(!st) return;
+  const ss=st.sinekler||[]; if(ss.length!==sinekSayi){ sinekSayi=ss.length; if(secili>=sinekSayi) secili=0; secimCiz(); }
+  $("durumlar").innerHTML=ss.map((s,i)=>`<div class="st" style="color:${renk[i]}"><b>Sinek ${i+1}</b> <span style="color:${s.mode==='dur'?'var(--text)':'var(--hot)'}">${s.status}</span></div>`).join("") || `<div class="st">Bekleniyor…</div>`;
+  const s=ss[secili]; if(!s) return;
+  if(yeni){ B=s; (s.fired||[]).forEach(i=>flash[i]=1); dirty=true; }
+  BARS.forEach(([k])=>{const v=(s.R||{})[k]||0;$("b_"+k).style.width=Math.min(100,v/60*100)+"%";$("v_"+k).textContent=v.toFixed(1)+" Hz";});
+  const w=s.ruzgar_his||[0,0];
+  $("windinfo").textContent = (env&&env.ruzgar&&env.ruzgar.acik) ? (s.evde?`· Sinek ${secili+1} evde, rüzgâr hissetmiyor`:`· Sinek ${secili+1}: sol anten ${w[0]} Hz, sağ anten ${w[1]} Hz`) : "";
+  $("evinfo").textContent = ss.map((x,i)=>x.evde?`Sinek ${i+1} evde`:"").filter(Boolean).join(" · ");
+  if(typeof s.aclik==="number" && Date.now()-aclikSent>6000){ const p=Math.round(s.aclik*100); $("aclik").value=p; $("aclikv").textContent="%"+p; $("aclikinfo").textContent=p<=15?"Tok: şekere ilgisi az.":p>=80?"Çok aç: şekere çok hassas, acıya daha az.":"Davranışı zorlamaz; tat ve koku nöronlarının hassasiyetini değiştirir."; }
+  if(s.dokunma||s.temas){ $("dokunbtn").className="on"; $("dokuninfo").textContent=(s.temas?"Öteki sinek karnına değiyor":"Dokunuluyor")+" · ileri nöronları: "+Object.entries(s.ileri_turler||{}).map(([k,v])=>k+" "+v+" Hz").join(", "); }
+  else if($("dokuninfo").textContent.startsWith("Dokunuluyor")||$("dokuninfo").textContent.startsWith("Öteki")){ $("dokunbtn").className=""; $("dokuninfo").textContent="Dokunuş bitti."; }
+  if(Date.now()-cvaSent>6000) cvaCiz(!!s.cva);
+  const fh=s.feromon_hz||[0,0], ch=s.cva_hz||[0,0];
+  $("feromoninfo").textContent = (Math.max(...fh)>0||Math.max(...ch)>0) ? `Sinek ${secili+1} kokluyor · dişi feromonu: sol ${fh[0]} Hz, sağ ${fh[1]} Hz`+(Math.max(...ch)>0?` · cVA: sol ${ch[0]} Hz, sağ ${ch[1]} Hz`:"") : `Sinek ${secili+1} şu an öteki sineğin kokusunu almıyor (uzak).`;
+  $("meta").textContent=`Sinek zamanı: ${Number(st.t).toFixed(2)} sn · Sinek ${secili+1}'de şu an ateşleyen nöron: ${(s.nfired||0).toLocaleString("tr")} · hesaplama süresi: ${st.elapsed} sn`;
+}
+async function poll(){
+  try{
+    const r=await fetch("canli/mahalle_durum.json?"+Date.now(),{cache:"no-store"});
+    if(r.ok){
+      const st=await r.json();
+      if(st.renk) renk=st.renk.map(rgb);
+      if(st.ortam && Date.now()-envSent>5000){ env=JSON.parse(JSON.stringify(st.ortam)); drawEnvUI(); }
+      const yeni = st.t!==lastT;
+      if(yeni){ lastT=st.t; son=st; if(!st.starting) $("world").src="canli/mahalle_dunya.jpg?"+Date.now(); }
+      goster(st, yeni); etiketle();
+      recOn=!!st.kayit;
+      $("rectxt").textContent = recOn ? ("Kaydediliyor: "+st.kayit_dosya) : (st.kayit_dosya ? ("Son kayıt: "+st.kayit_dosya) : "");
+      const lm = Date.parse(r.headers.get("Last-Modified")||"");
+      const stale = !st.starting && (isNaN(lm) ? false : Date.now()-lm > 20000);
+      setRun(st.starting ? "basliyor" : (st.done || stale) ? "durdu" : "calisiyor");
+    }
+  }catch(e){ $("live").className=""; $("livetxt").textContent="sunucuya ulaşılamıyor"; }
+  setTimeout(poll,350);
+}
+$("world").addEventListener("load",etiketle);
+let lt=performance.now();
+function frame(now){const dt=now-lt;lt=now;
+  let any=false; for(let i=0;i<N;i++){ if(flash[i]>0){flash[i]=Math.max(0,flash[i]-dt/900); any=true;} }
+  if(view.auto){view.yaw+=dt*0.00012;dirty=true;}
+  if(any||dirty){dirty=false;draw();}
+  requestAnimationFrame(frame);}
+resize(); poll(); requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>

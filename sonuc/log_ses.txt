@@ -1,0 +1,1 @@
+ses: 387 nöron uyarýlýyor, süre 1000.0 ms

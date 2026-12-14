@@ -1,0 +1,8 @@
+
+=== KC->MBON12 x1.0 ===
+  [önce] notr: MBON12 10.1 Hz, dönüş  +2.4 (±0.5), ileri  9.4 (±0.2) | kokusuz: MBON12  8.8 Hz, dönüş  +3.5 (±0.5), ileri  7.4 (±0.3)
+  [sonra] notr: MBON12  7.1 Hz, dönüş  +1.1 (±0.4), ileri  8.7 (±0.2) | kokusuz: MBON12  6.9 Hz, dönüş  +5.1 (±0.4), ileri  7.3 (±0.3)
+
+=== KC->MBON12 x1.0 ===
+  [önce] notr: MBON12 10.0 Hz, dönüş  +2.0 (±0.7), ileri  9.4 (±0.3) | kokusuz: MBON12  8.4 Hz, dönüş  +4.2 (±0.6), ileri  7.0 (±0.2)
+  [sonra] notr: MBON12  6.9 Hz, dönüş  +2.1 (±0.6), ileri  9.1 (±0.3) | kokusuz: MBON12  6.9 Hz, dönüş  +4.1 (±0.4), ileri  7.0 (±0.3)

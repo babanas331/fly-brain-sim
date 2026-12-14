@@ -1,0 +1,32 @@
+=== eşleştirilen OCT | 12 tekrar | tohum 13 ===
+  [önce] OCT     KC %15.2 | hedef MBON 12.1 Hz | dönüş  +3.7 (±0.5) | ileri  8.5 (±0.3)
+  [önce] MCH     KC %12.5 | hedef MBON 11.8 Hz | dönüş  +1.6 (±0.6) | ileri  7.6 (±0.3)
+  [önce] kokusuz KC %10.7 | hedef MBON 10.9 Hz | dönüş  +4.9 (±0.8) | ileri  7.4 (±0.2)
+  [sonra] OCT     KC %15.2 | hedef MBON 10.6 Hz | dönüş  +3.7 (±0.6) | ileri  9.0 (±0.3)
+  [sonra] MCH     KC %12.3 | hedef MBON 10.6 Hz | dönüş  +0.9 (±0.6) | ileri  7.2 (±0.3)
+  [sonra] kokusuz KC %10.8 | hedef MBON 10.5 Hz | dönüş  +4.1 (±0.5) | ileri  7.0 (±0.4)
+  değişim (sonra - önce): OCT: dönüş -0.0 ileri +0.5 | MCH: dönüş -0.6 ileri -0.4 | kokusuz: dönüş -0.8 ileri -0.3
+=== eşleştirilen MCH | 12 tekrar | tohum 13 ===
+  [önce] OCT     KC %15.2 | hedef MBON 12.1 Hz | dönüş  +3.7 (±0.5) | ileri  8.5 (±0.3)
+  [önce] MCH     KC %12.5 | hedef MBON 11.8 Hz | dönüş  +1.6 (±0.6) | ileri  7.6 (±0.3)
+  [önce] kokusuz KC %10.7 | hedef MBON 10.9 Hz | dönüş  +4.9 (±0.8) | ileri  7.4 (±0.2)
+  [sonra] OCT     KC %15.2 | hedef MBON 11.1 Hz | dönüş  +4.1 (±0.6) | ileri  8.5 (±0.3)
+  [sonra] MCH     KC %12.2 | hedef MBON 10.6 Hz | dönüş  +1.1 (±0.7) | ileri  7.5 (±0.3)
+  [sonra] kokusuz KC %10.9 | hedef MBON 10.5 Hz | dönüş  +4.0 (±0.7) | ileri  7.3 (±0.4)
+  değişim (sonra - önce): OCT: dönüş +0.4 ileri +0.1 | MCH: dönüş -0.5 ileri -0.2 | kokusuz: dönüş -0.9 ileri -0.0
+=== eşleştirilen OCT | 12 tekrar | tohum 29 ===
+  [önce] OCT     KC %15.3 | hedef MBON 12.2 Hz | dönüş  +3.1 (±0.5) | ileri  8.8 (±0.3)
+  [önce] MCH     KC %12.3 | hedef MBON 12.1 Hz | dönüş  +2.1 (±0.6) | ileri  6.6 (±0.3)
+  [önce] kokusuz KC %10.8 | hedef MBON 11.4 Hz | dönüş  +4.0 (±0.4) | ileri  7.3 (±0.2)
+  [sonra] OCT     KC %15.3 | hedef MBON 10.5 Hz | dönüş  +2.3 (±0.7) | ileri  8.6 (±0.4)
+  [sonra] MCH     KC %12.4 | hedef MBON 10.8 Hz | dönüş  +1.2 (±0.6) | ileri  7.4 (±0.3)
+  [sonra] kokusuz KC %10.7 | hedef MBON 10.3 Hz | dönüş  +5.0 (±0.6) | ileri  7.9 (±0.4)
+  değişim (sonra - önce): OCT: dönüş -0.8 ileri -0.2 | MCH: dönüş -0.9 ileri +0.8 | kokusuz: dönüş +1.0 ileri +0.6
+=== eşleştirilen MCH | 12 tekrar | tohum 29 ===
+  [önce] OCT     KC %15.3 | hedef MBON 12.2 Hz | dönüş  +3.1 (±0.5) | ileri  8.8 (±0.3)
+  [önce] MCH     KC %12.3 | hedef MBON 12.1 Hz | dönüş  +2.1 (±0.6) | ileri  6.6 (±0.3)
+  [önce] kokusuz KC %10.8 | hedef MBON 11.4 Hz | dönüş  +4.0 (±0.4) | ileri  7.3 (±0.2)
+  [sonra] OCT     KC %15.4 | hedef MBON 10.9 Hz | dönüş  +3.8 (±0.6) | ileri  8.5 (±0.2)
+  [sonra] MCH     KC %12.3 | hedef MBON 10.6 Hz | dönüş  +1.1 (±0.9) | ileri  8.1 (±0.4)
+  [sonra] kokusuz KC %10.8 | hedef MBON 10.2 Hz | dönüş  +5.0 (±0.6) | ileri  7.7 (±0.2)
+  değişim (sonra - önce): OCT: dönüş +0.6 ileri -0.3 | MCH: dönüş -1.0 ileri +1.5 | kokusuz: dönüş +1.0 ileri +0.5

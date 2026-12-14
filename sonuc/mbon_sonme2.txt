@@ -1,0 +1,10 @@
+MBON (bölme): 8.9 -> 6.3 Hz
+atlama 1:   1638 nöron | gerilimi anlamlı değişen    40 (ort |Δ| 1.04 mV) | ateşlemesi anlamlı değişen    7 | gerilimi değişenlerin ateşleyen oranı %30
+    en çok gerilim değişen: MBON24 -60.6->-55.5 mV (0->0 Hz); MBON24 -66.8->-62.7 mV (0->0 Hz); SIP088 -53.1->-56.1 mV (4->0 Hz); CB3112 -50.7->-52.3 mV (0->0 Hz); LHAD1k1 -56.6->-58.1 mV (0->0 Hz); CB3369 -50.6->-51.9 mV (1->0 Hz)
+atlama 2:  19033 nöron | gerilimi anlamlı değişen    54 (ort |Δ| 0.57 mV) | ateşlemesi anlamlı değişen    0 | gerilimi değişenlerin ateşleyen oranı %7
+    en çok gerilim değişen: SIP064 -52.0->-50.9 mV (18->16 Hz); CB1437 -55.7->-54.7 mV (0->0 Hz); CB2117 -53.8->-54.7 mV (0->0 Hz); CB2991 -53.5->-52.6 mV (0->0 Hz); CB2532 -54.1->-53.4 mV (0->0 Hz); SMP039 -51.9->-52.7 mV (0->0 Hz)
+atlama 3:  59189 nöron | gerilimi anlamlı değişen   111 (ort |Δ| 0.51 mV) | ateşlemesi anlamlı değişen    1 | gerilimi değişenlerin ateşleyen oranı %0
+    en çok gerilim değişen: L2 -53.0->-52.3 mV (0->0 Hz); aMe5 -51.9->-52.6 mV (0->0 Hz); CB0091 -51.6->-52.2 mV (0->1 Hz); Tm8a -51.9->-52.6 mV (0->0 Hz); L3 -52.0->-52.7 mV (0->0 Hz); Mi13 -52.6->-51.9 mV (0->0 Hz)
+atlama 4:  39736 nöron | gerilimi anlamlı değişen    80 (ort |Δ| 0.53 mV) | ateşlemesi anlamlı değişen    0 | gerilimi değişenlerin ateşleyen oranı %0
+    en çok gerilim değişen: Y3 -51.8->-52.6 mV (0->0 Hz); Tm21 -51.6->-52.4 mV (0->0 Hz); T5b -51.7->-52.5 mV (0->0 Hz); CB4176 -52.7->-52.0 mV (0->0 Hz); Li03 -51.8->-52.4 mV (0->0 Hz); T4a -51.7->-52.4 mV (0->0 Hz)
+hedef DN'ler: DNa02/right -66.5->-66.5 mV 0->0 Hz; DNg97/right -55.6->-55.8 mV 14->12 Hz; DNg97/left -62.9->-62.9 mV 1->1 Hz; DNp09/right -59.6->-59.5 mV 0->0 Hz; DNa01/left -53.0->-52.7 mV 19->17 Hz; DNa02/left -51.5->-51.4 mV 48->48 Hz; DNp09/left -55.2->-55.3 mV 0->0 Hz; DNg100/left -51.6->-51.6 mV 23->23 Hz; DNa01/right -56.9->-55.8 mV 1->2 Hz; DNg100/right -51.4->-51.4 mV 25->24 Hz

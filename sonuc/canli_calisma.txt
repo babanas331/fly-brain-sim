@@ -1,0 +1,13 @@
+INFO       Cache size for target 'cython': 1164 MB.
+You can call clear_cache('cython') to delete all files from the cache or manually delete files in the 'C:\Users\<kullanici>\.cython\brian_extensions' directory. [brian2]
+beyin kuruluyor...
+beyin hazır
+  0.00s ortam: {"items": [{"t": "seker", "x": 5.0, "y": 0.0}, {"t": "seker", "x": 3.72, "y": 7.03}, {"t": "seker", "x": 3.03, "y": 7.78}, {"t": "seker", "x": 0.73, "y": 6.18}, {"t": "seker", "x": 4.84, "y": 7.94}], "ruzgar": {"acik": true, "yon": 180.0, "guc": 1.0}, "ev": true}
+  0.00s Hissettiği: meyve kokusu, rüzgâr (açlık %70)  →  Duruyor (hiçbir hareket nöronu ateşlemiyor)  {"ileri": 0.0, "donL": 0.0, "donR": 0.0, "geri": 0.0, "kacis": 0.0, "yeme": 0.0, "anten": 0.0}
+... 0.0s (3 sn)
+  0.02s Hissettiği: meyve kokusu, rüzgâr (açlık %70)  →  Yürüyor (ileri nöronları DNp09/DNg100/DNg97/DNb08)  {"ileri": 10.0, "donL": 0.0, "donR": 0.0, "geri": 0.0, "kacis": 0.0, "yeme": 0.0, "anten": 0.0}
+  0.32s karnına dokunuldu
+  0.84s Hissettiği: bastığı: Şeker, meyve kokusu, rüzgâr (açlık %70)  →  Durdu · yiyor/içiyor (yeme kas nöronları)  {"ileri": 10.0, "donL": 45.0, "donR": 25.0, "geri": 0.0, "kacis": 0.0, "yeme": 8.3, "anten": 1.0}
+... 1.0s (143 sn)
+durdurma isteği
+bitti 177 sn

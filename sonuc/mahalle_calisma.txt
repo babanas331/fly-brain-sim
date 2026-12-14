@@ -1,0 +1,13 @@
+nöron grupları...
+beyin sunucusu başlatılıyor...
+beyinler hazır: 3 sinek x 138639 nöron (tohum 28632)
+  0.00s ortam: {"items": [{"t": "seker", "x": 5.0, "y": 0.0}, {"t": "seker", "x": 3.72, "y": 7.03}, {"t": "seker", "x": 3.03, "y": 7.78}, {"t": "seker", "x": 0.73, "y": 6.18}, {"t": "seker", "x": 4.84, "y": 7.94}, {"t": "aci", "x": 5.68, "y": 3.73}, {"t": "su", "x": 5.25, "y": -2.32}], "ruzgar": {"acik": false, "yon": 180.0, "guc": 1.0}, "ev": true}
+  0.00s sinek1: Hissettiği: meyve kokusu (açlık %70)  →  Duruyor  {"ileri": 0.0, "donL": 0.0, "donR": 0.0, "geri": 0.0, "kacis": 0.0, "yeme": 0.0, "anten": 0.0}
+  0.00s sinek2: Hissettiği: meyve kokusu (açlık %70)  →  Duruyor  {"ileri": 0.0, "donL": 0.0, "donR": 0.0, "geri": 0.0, "kacis": 0.0, "yeme": 0.0, "anten": 0.0}
+  0.00s sinek3: Hissettiği: meyve kokusu (açlık %70)  →  Duruyor  {"ileri": 0.0, "donL": 0.0, "donR": 0.0, "geri": 0.0, "kacis": 0.0, "yeme": 0.0, "anten": 0.0}
+... 0.0s (1 sn)
+  0.02s sinek1: Hissettiği: meyve kokusu (açlık %70)  →  Yürüyor (ileri nöronları)  {"ileri": 5.0, "donL": 0.0, "donR": 0.0, "geri": 0.0, "kacis": 0.0, "yeme": 0.0, "anten": 0.0}
+  0.02s sinek2: Hissettiği: meyve kokusu (açlık %70)  →  Yürüyor (ileri nöronları)  {"ileri": 10.0, "donL": 15.0, "donR": 0.0, "geri": 0.0, "kacis": 0.0, "yeme": 0.0, "anten": 0.0}
+  0.02s sinek3: Hissettiği: meyve kokusu (açlık %70)  →  Yürüyor (ileri nöronları)  {"ileri": 5.0, "donL": 10.0, "donR": 0.0, "geri": 0.0, "kacis": 0.0, "yeme": 0.0, "anten": 0.0}
+durdurma isteği
+bitti 6 sn

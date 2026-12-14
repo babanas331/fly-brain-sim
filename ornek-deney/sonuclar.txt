@@ -1,0 +1,138 @@
+======================================================================
+SİNEK BEYNİ DENEY PROGRAMI  ·  2026-12-03 20:38
+Beyin + sinir kordonu (BANC) kuruluyor, yaklaşık 20-40 saniye sürer...
+Hazır: 162.733 nöron · 13.437.777 bağlantı (8 sn)
+
+Neyi uyaralım?
+  1) Şeker tadı (ağızdaki şeker nöronları)  (79 nöron)
+  2) Acı tadı (ağızdaki acı nöronları)  (48 nöron)
+  3) Meyve kokusu (iki anten)  (236 nöron)
+  4) Meyve kokusu (sadece SOL anten)  (119 nöron)
+  5) Rüzgâr (anten rüzgâr nöronları JO-C/E)  (460 nöron)
+  6) Yaklaşan nesne (göz: LC4 + LPLC2)  (294 nöron)
+  7) Yürüme komut nöronu DNg100  (2 nöron)
+  8) Temizlenme nöronu DNge025  (10 nöron)
+  9) Karına dokunma (karın kıl nöronları)  (689 nöron)
+  10) Orta bacaklara dokunma (bacak kıl nöronları)  (956 nöron)
+  11) Feromon kokusu (ORN_DA1, cVA)  (223 nöron)
+  12) Kendi yazacağım nöron türü (ör. DNg97, MDN, DNp01, LC4)
+Seçimin (1-12): 1
+Kaç Hz ile uyaralım (saniyede ateşleme) [Enter = 150]: 
+Kaç milisaniye sürsün [Enter = 500]: 
+
+SONUÇ: Şeker tadı (ağızdaki şeker nöronları)  ·  79 nöron, 150.0 Hz, 500 ms  ·  hesaplama 6 sn
+----------------------------------------------------------------------
+Ateşleyen nöron sayısı: 180  (toplam 162.733)
+Bacak kas nöronları (ortalama ateşleme, aktif nöron):
+   ön    bacaklar  sol:  0.03 Hz (1/65)   sağ:  0.06 Hz (1/65)
+   orta  bacaklar  sol:  0.00 Hz (0/59)   sağ:  0.00 Hz (0/63)
+   arka  bacaklar  sol:  0.00 Hz (0/55)   sağ:  0.00 Hz (0/62)
+Yürüme nöronları: DNg16 18.0 Hz
+Dönme nöronları (DNa01/DNa02): sol 0.0 Hz, sağ 0.0 Hz
+Kaçış nöronu (DNp01, dev lif): 0.0 Hz
+Yeme kasları (hortum + yutak): 4/57 nöron ateşledi
+Kilitlenen (200 Hz üstü) nöron: 0
+YORUM: yeme kasları çalıştı → hortumu uzatıp yemeye yöneliyor
+----------------------------------------------------------------------
+Başka deney yapalım mı? (e/h) [Enter = e]: e
+
+Neyi uyaralım?
+  1) Şeker tadı (ağızdaki şeker nöronları)  (79 nöron)
+  2) Acı tadı (ağızdaki acı nöronları)  (48 nöron)
+  3) Meyve kokusu (iki anten)  (236 nöron)
+  4) Meyve kokusu (sadece SOL anten)  (119 nöron)
+  5) Rüzgâr (anten rüzgâr nöronları JO-C/E)  (460 nöron)
+  6) Yaklaşan nesne (göz: LC4 + LPLC2)  (294 nöron)
+  7) Yürüme komut nöronu DNg100  (2 nöron)
+  8) Temizlenme nöronu DNge025  (10 nöron)
+  9) Karına dokunma (karın kıl nöronları)  (689 nöron)
+  10) Orta bacaklara dokunma (bacak kıl nöronları)  (956 nöron)
+  11) Feromon kokusu (ORN_DA1, cVA)  (223 nöron)
+  12) Kendi yazacağım nöron türü (ör. DNg97, MDN, DNp01, LC4)
+Seçimin (1-12): 7
+Kaç Hz ile uyaralım (saniyede ateşleme) [Enter = 150]: 
+Kaç milisaniye sürsün [Enter = 500]: 
+
+SONUÇ: Yürüme komut nöronu DNg100  ·  2 nöron, 150.0 Hz, 500 ms  ·  hesaplama 6 sn
+----------------------------------------------------------------------
+Ateşleyen nöron sayısı: 1.150  (toplam 162.733)
+Bacak kas nöronları (ortalama ateşleme, aktif nöron):
+   ön    bacaklar  sol:  1.08 Hz (10/65)   sağ:  1.38 Hz (10/65)
+   orta  bacaklar  sol:  1.05 Hz (8/59)   sağ:  1.81 Hz (6/63)
+   arka  bacaklar  sol:  3.35 Hz (16/55)   sağ:  2.71 Hz (14/62)
+Yürüme nöronları: DNg100 103.0 Hz, DNbe003 10.0 Hz, DNg13 2.0 Hz, MDN 8.0 Hz
+Dönme nöronları (DNa01/DNa02): sol 9.0 Hz, sağ 8.0 Hz
+Kaçış nöronu (DNp01, dev lif): 0.0 Hz
+Yeme kasları (hortum + yutak): 0/57 nöron ateşledi
+Kilitlenen (200 Hz üstü) nöron: 0
+YORUM: bacaklar çalıştı (yürüme/bacak hareketi başladı)
+----------------------------------------------------------------------
+Başka deney yapalım mı? (e/h) [Enter = e]: e
+
+Neyi uyaralım?
+  1) Şeker tadı (ağızdaki şeker nöronları)  (79 nöron)
+  2) Acı tadı (ağızdaki acı nöronları)  (48 nöron)
+  3) Meyve kokusu (iki anten)  (236 nöron)
+  4) Meyve kokusu (sadece SOL anten)  (119 nöron)
+  5) Rüzgâr (anten rüzgâr nöronları JO-C/E)  (460 nöron)
+  6) Yaklaşan nesne (göz: LC4 + LPLC2)  (294 nöron)
+  7) Yürüme komut nöronu DNg100  (2 nöron)
+  8) Temizlenme nöronu DNge025  (10 nöron)
+  9) Karına dokunma (karın kıl nöronları)  (689 nöron)
+  10) Orta bacaklara dokunma (bacak kıl nöronları)  (956 nöron)
+  11) Feromon kokusu (ORN_DA1, cVA)  (223 nöron)
+  12) Kendi yazacağım nöron türü (ör. DNg97, MDN, DNp01, LC4)
+Seçimin (1-12): 9
+Kaç Hz ile uyaralım (saniyede ateşleme) [Enter = 100]: 
+Kaç milisaniye sürsün [Enter = 500]: 
+
+SONUÇ: Karına dokunma (karın kıl nöronları)  ·  689 nöron, 100.0 Hz, 500 ms  ·  hesaplama 6 sn
+----------------------------------------------------------------------
+Ateşleyen nöron sayısı: 2.285  (toplam 162.733)
+Bacak kas nöronları (ortalama ateşleme, aktif nöron):
+   ön    bacaklar  sol:  0.68 Hz (10/65)   sağ:  1.20 Hz (9/65)
+   orta  bacaklar  sol:  1.12 Hz (10/59)   sağ:  2.06 Hz (9/63)
+   arka  bacaklar  sol:  1.05 Hz (10/55)   sağ:  1.00 Hz (12/62)
+Yürüme nöronları: DNg100 22.0 Hz, DNg97 23.0 Hz, DNb08 2.0 Hz, DNbe003 2.0 Hz, DNg16 37.0 Hz, DNg13 4.0 Hz, MDN 3.0 Hz
+Dönme nöronları (DNa01/DNa02): sol 5.0 Hz, sağ 6.0 Hz
+Kaçış nöronu (DNp01, dev lif): 0.0 Hz
+Yeme kasları (hortum + yutak): 0/57 nöron ateşledi
+Kilitlenen (200 Hz üstü) nöron: 0
+YORUM: bacaklar çalıştı (yürüme/bacak hareketi başladı)
+----------------------------------------------------------------------
+Başka deney yapalım mı? (e/h) [Enter = e]: e
+
+Neyi uyaralım?
+  1) Şeker tadı (ağızdaki şeker nöronları)  (79 nöron)
+  2) Acı tadı (ağızdaki acı nöronları)  (48 nöron)
+  3) Meyve kokusu (iki anten)  (236 nöron)
+  4) Meyve kokusu (sadece SOL anten)  (119 nöron)
+  5) Rüzgâr (anten rüzgâr nöronları JO-C/E)  (460 nöron)
+  6) Yaklaşan nesne (göz: LC4 + LPLC2)  (294 nöron)
+  7) Yürüme komut nöronu DNg100  (2 nöron)
+  8) Temizlenme nöronu DNge025  (10 nöron)
+  9) Karına dokunma (karın kıl nöronları)  (689 nöron)
+  10) Orta bacaklara dokunma (bacak kıl nöronları)  (956 nöron)
+  11) Feromon kokusu (ORN_DA1, cVA)  (223 nöron)
+  12) Kendi yazacağım nöron türü (ör. DNg97, MDN, DNp01, LC4)
+Seçimin (1-12): 12
+Nöron türünün adı: DNb08
+Kaç Hz ile uyaralım (saniyede ateşleme) [Enter = 150]: 
+Kaç milisaniye sürsün [Enter = 500]: 
+
+SONUÇ: Nöron türü DNb08  ·  4 nöron, 150.0 Hz, 500 ms  ·  hesaplama 6 sn
+----------------------------------------------------------------------
+Ateşleyen nöron sayısı: 396  (toplam 162.733)
+Bacak kas nöronları (ortalama ateşleme, aktif nöron):
+   ön    bacaklar  sol:  0.65 Hz (6/65)   sağ:  1.02 Hz (11/65)
+   orta  bacaklar  sol:  0.78 Hz (7/59)   sağ:  0.76 Hz (8/63)
+   arka  bacaklar  sol:  1.93 Hz (16/55)   sağ:  0.65 Hz (10/62)
+Yürüme nöronları: DNg100 24.0 Hz, DNb08 112.5 Hz, DNg16 53.0 Hz
+Dönme nöronları (DNa01/DNa02): sol 0.0 Hz, sağ 0.0 Hz
+Kaçış nöronu (DNp01, dev lif): 0.0 Hz
+Yeme kasları (hortum + yutak): 0/57 nöron ateşledi
+Kilitlenen (200 Hz üstü) nöron: 0
+YORUM: bacaklar çalıştı (yürüme/bacak hareketi başladı)
+----------------------------------------------------------------------
+Başka deney yapalım mı? (e/h) [Enter = e]: h
+Görüşmek üzere. Sonuçlar 'sonuclar.txt' dosyasına kaydedildi.

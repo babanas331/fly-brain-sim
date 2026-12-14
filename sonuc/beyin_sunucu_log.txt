@@ -1,0 +1,6 @@
+kod\gpu_beyin.py:44: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\Context.cpp:855.)
+  W = torch.sparse_coo_tensor(ix, torch.from_numpy(w.astype(np.float32)), (self.N, self.N)).coalesce().to_sparse_csr()
+kod\gpu_beyin.py:44: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\SparseCsrTensorImpl.cpp:51.)
+  W = torch.sparse_coo_tensor(ix, torch.from_numpy(w.astype(np.float32)), (self.N, self.N)).coalesce().to_sparse_csr()
+beyin sunucusu hazır: 3 sinek, 138639 nöron, port 64822
+beyin sunucusu kapandı

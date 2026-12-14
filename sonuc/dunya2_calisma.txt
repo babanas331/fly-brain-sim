@@ -1,0 +1,332 @@
+INFO       Cache size for target 'cython': 1091 MB.
+You can call clear_cache('cython') to delete all files from the cache or manually delete files in the 'C:\Users\<kullanici>\.cython\brian_extensions' directory. [brian2]
+beyin kuruluyor...
+beyin hazır
+WARNING:imageio_ffmpeg:IMAGEIO FFMPEG_WRITER WARNING: input image is not divisible by macro_block_size=8, resizing from (1440, 630) to (1440, 632) to ensure video compatibility with most codecs and players. To prevent resizing, make your input image divisible by the macro_block_size or set the macro_block_size to 1 (risking incompatibility).
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 24.11271858,
+       65.33979797,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+ 0.00s Bastığı yer: boş zemin · kokladığı: meyve kokusu  →  Dönüyor (dönme nöronları DNa01/DNa02)  {"ileri": 0.0, "donL": 25.0, "donR": 10.0, "geri": 0.0, "kacis": 0.0, "yeme": 0.2, "anten": 1.0}
+... 0.0/10.0s (2 sn)
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 23.96426582,
+       67.32389069,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 23.85758972,
+       67.70468903,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 23.55288887,
+       68.95587921,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 23.62360382,
+       68.50569916,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 23.19166946,
+       70.30702209,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 23.08999252,
+       70.62593842,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 22.46310234,
+       72.47894287,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 22.24843216,
+       73.63733673,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 21.66932869,
+       76.99447632,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 21.51773262,
+       77.24588776,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 20.92329979,
+       79.03368378,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 21.36376572,
+       76.90255737,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 21.84707069,
+       75.05389404,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 21.83555984,
+       75.04655457,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 20.91887093,
+       78.84396362,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 21.3560524 ,
+       75.69643402,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 21.88261223,
+       74.18115997,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 21.99059868,
+       74.0112381 ,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 21.38456917,
+       76.77818298,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 21.45421219,
+       75.05059052,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 22.23051071,
+       72.61904144,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 22.07148361,
+       73.61101532,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 21.56454277,
+       75.72616577,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 21.17168999,
+       76.62297058,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 21.90209579,
+       74.53096771,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 21.90298271,
+       74.72827911,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 21.6762104 ,
+       75.42081451,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 20.98269844,
+       78.17537689,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 21.92320251,
+       73.66027069,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 22.37486076,
+       72.21413422,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 22.19932747,
+       73.21614838,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 21.09567261,
+       78.06896973,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 21.30111122,
+       76.3775177 ,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 21.26582336,
+       77.28791046,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 21.39251518,
+       76.60660553,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 20.69675255,
+       80.06233215,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 21.23690987,
+       76.02127838,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 21.29616547,
+       76.92499542,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 21.42008209,
+       76.59860992,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 20.9045887 ,
+       78.84185028,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 20.74480438,
+       78.60440063,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 21.4240551 ,
+       76.46994019,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 21.46907425,
+       76.56637573,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 20.99486351,
+       78.6843338 ,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 20.61784744,
+       80.0243988 ,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 20.73806763,
+       79.61579132,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 20.67077255,
+       80.27529144,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 20.69147491,
+       79.73190308,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 20.22363853,
+       81.71799469,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 20.79698944,
+       78.6546402 ,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+... 1.0/10.0s (91 sn)
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 20.89052963,
+       79.16139221,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 21.0687809 ,
+       78.28603363,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 20.33279037,
+       81.69329071,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 20.98362732,
+       77.70885468,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 20.92702484,
+       78.89704132,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 20.98867035,
+       78.79807281,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 20.47002411,
+       81.58289337,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 20.51562309,
+       80.92324066,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 20.47688675,
+       81.23200226,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 20.09414673,
+       83.27420044,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 19.77511597,
+       84.96826172,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 19.65844536,
+       84.20278931,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 19.84958458,
+       83.94596863,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 19.7110939 ,
+       83.90074158,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 19.97805786,
+       81.9683075 ,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 19.96516228,
+       81.22808838,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 20.05648613,
+       82.44403076,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 19.86532974,
+       83.69276428,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 19.84359741,
+       83.80162048,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 19.66781998,
+       83.95855713,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 19.72242546,
+       83.32183075,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 19.48514748,
+       85.35862732,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 19.67320251,
+       83.7092514 ,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 19.11102676,
+       86.50944519,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 19.56062126,
+       83.10637665,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 19.417593  ,
+       86.10523224,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 19.53313065,
+       84.70365143,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 19.12026215,
+       87.01377869,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 19.28314209,
+       84.90145874,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 19.45991135,
+       84.59442139,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 19.44146919,
+       84.45100403,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 19.3152256 ,
+       85.13311768,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 19.25726509,
+       84.1183548 ,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 19.55343819,
+       83.36405182,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 19.66530991,
+       82.76828003,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 19.62703896,
+       82.59255219,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 19.71223259,
+       81.60639191,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 20.41597176,
+       78.49736023,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 20.73493767,
+       75.92675781,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 20.99492073,
+       74.66641235,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 20.54197121,
+       74.60099792,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 20.93337822,
+       73.59568787,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 21.19910812,
+       71.42813873,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 21.92401123,
+       68.57719421,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 21.88251114,
+       66.8432312 ,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 22.63080597,
+       64.1350174 ,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 21.73046303,
+       69.91886902,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 22.22105408,
+       67.91904449,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 22.34394264,
+       66.43978882,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 22.46482086,
+       64.96704865,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+... 2.0/10.0s (185 sn)
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 21.96983337,
+       68.40911865,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 22.83592606,
+       64.18389893,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 22.9329834 ,
+       63.04768372,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 22.88095856,
+       62.27288818,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 22.88888359,
+       63.30559158,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 23.84543228,
+       59.37922668,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 24.36739922,
+       57.90284729,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 24.32284927,
+       56.34292984,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 24.37488174,
+       56.92756271,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 23.72709274,
+       59.80525589,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 24.64762878,
+       57.61699677,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 24.75004196,
+       55.41289902,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 25.13033295,
+       54.66984177,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 24.90207481,
+       56.05712891,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 27.78991318,
+       50.05744171,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 28.99191093,
+       47.32097244,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 29.38077736,
+       46.86339188,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 27.36675644,
+       51.33730698,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 29.14544868,
+       48.51092148,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 29.96278572,
+       46.9012146 ,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 29.97193146,
+       46.37150955,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 28.79309464,
+       48.73920441,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 28.51532364,
+       49.50071335,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 29.01479912,
+       48.32929993,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 29.1684761 ,
+       47.79174805,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 29.04635429,
+       48.06891251,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 29.07102776,
+       47.9410553 ,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 29.8688221 ,
+       46.72810364,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 30.04364777,
+       45.55350494,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 29.75309944,
+       46.5243988 ,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 29.71855736,
+       46.4281311 ,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 30.83216095,
+       45.43424225,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 29.96170807,
+       45.92017365,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 30.37018776,
+       45.47855377,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 29.51563263,
+       47.47587204,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 30.65737152,
+       46.33383179,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 32.14112473,
+       43.77736664,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 32.69867706,
+       42.77697754,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 30.78767586,
+       45.98383331,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 31.60034561,
+       45.56069565,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 32.91609192,
+       43.86358261,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 33.41679382,
+       42.5880928 ,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 31.72578049,
+       44.94470215,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 32.004673  ,
+       45.03577805,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 32.96879578,
+       44.15886307,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 33.80807114,
+       42.43154907,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 32.63692474,
+       44.185112  ,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 33.14796066,
+       44.02798843,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 34.76388931,
+       43.08588791,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 37.97743988,
+       39.21014404,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+... 3.0/10.0s (279 sn)
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 37.49790955,
+       39.7642746 ,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 35.24488449,
+       42.24198151,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 35.51886749,
+       42.48514175,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 37.01826477,
+       40.72688675,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 36.57654572,
+       40.97302628,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 35.3259697 ,
+       42.37276459,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 36.74365616,
+       41.0188179 ,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 37.88821793,
+       39.93881989,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 37.82539749,
+       39.71375656,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]
+WARNING    'rates' is an internal variable of group 'poissongroup', but also exists in the run namespace with the value array([ 0.        ,  0.        ,  0.        , ..., 36.93038559,
+       40.69607162,  0.        ]). The internal variable will be used. [brian2.groups.group.Group.resolve.resolution_conflict]

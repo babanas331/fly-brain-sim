@@ -1,0 +1,150 @@
+# ---------------------------------------------------------------- döngü (canlı, sürekli)
+KONTROL = LIVE + r"\kontrol.json"
+def kontrol_oku():
+    try: return json.load(open(KONTROL, encoding="utf-8"))
+    except Exception: return {}
+adapt = {k: 1.0 for k in ["seker", "aci", "su", "toz"]}
+spk_i = np.zeros(0, np.int64); spk_t = np.zeros(0); n_seen = 0
+writer, rec_path = None, None
+LAB = {"dur": "Duruyor (hiçbir hareket nöronu ateşlemiyor)", "yuru": "Yürüyor (ileri nöronu DNp09)",
+       "don": "Dönüyor (dönme nöronları DNa01/DNa02)", "ye": "Durdu · yiyor/içiyor (yeme kas nöronları)",
+       "kacis": "KAÇIYOR (dev lif DNp01)", "geri": "Geri yürüyor (MDN)"}
+log, t0 = [], time.time()
+steps = int(CHUNK / 1000 / sim.timestep)
+last_mode = None
+n_total = int(RUN_S * 1000 / CHUNK) if RUN_S > 0 else None
+Lbase = None
+c = 0
+import io
+while n_total is None or c < n_total:
+    T = c * CHUNK / 1000
+    fx, fy = obs["fly"][0][:2]
+    kont = kontrol_oku()
+    if kont.get("dur"):
+        print("durdurma isteği", flush=True); break
+    # kayıt aç/kapat (kullanıcının butonu)
+    if kont.get("kayit") and writer is None:
+        rec_path = BASE + time.strftime(r"\kayit_%Y%m%d_%H%M%S.mp4")
+        writer = imageio_ffmpeg.write_frames(rec_path, (BW * 2, BH + 70), fps=30, quality=8, macro_block_size=8); writer.send(None)
+        print("kayıt başladı:", rec_path, flush=True)
+    elif not kont.get("kayit") and writer is not None:
+        writer.close(); writer = None; print("kayıt bitti:", rec_path, flush=True)
+    # 1) duyular
+    inr = np.zeros(len(allt))
+    odor = obs["odor_intensity"]            # (2 koku, 4 sensör): [palp sol, palp sağ, anten sol, anten sağ]
+    def put(key, hz):
+        for b in SENS[key]: inr[slot[b]] = hz
+    sat = lambda I: 150.0 * I / (I + 0.08)
+    put("meyveL", sat(odor[0, 2])); put("meyveR", sat(odor[0, 3]))
+    put("co2L", sat(odor[1, 2])); put("co2R", sat(odor[1, 3]))
+    touching = []
+    for nm, x, y, r, _, ch in PATCH:
+        inside = (fx - x) ** 2 + (fy - y) ** 2 < r ** 2
+        adapt[ch] = max(0.0, adapt[ch] - 0.02 / 2.5) if inside else min(1.0, adapt[ch] + 0.02 / 6)
+        if inside:
+            touching.append(nm); put(ch, 150.0 * adapt[ch])
+    if VISION:
+        lum = obs["vision"].mean(-1)                    # (2 göz, 721) parlaklık
+        if Lbase is None: Lbase = lum.copy()
+        Lbase += (lum - Lbase) * (CHUNK / 100.0)        # ışık alıcılarının uyumu (~100 ms)
+        vr = np.clip(10.0 + 400.0 * (lum - Lbase), 0, 200)
+        inr[VIS_SLOT] = vr[VIS_EYE, VIS_OMM]
+    pg.rates = inr * Hz
+    # 2) beyin
+    net.run(CHUNK * ms)
+    n_now = mon.num_spikes
+    if n_now > n_seen:
+        spk_i = np.concatenate([spk_i, np.asarray(mon.i[n_seen:n_now])])
+        spk_t = np.concatenate([spk_t, np.asarray(mon.t[n_seen:n_now] / ms)]); n_seen = n_now
+    tnow = float(net.t / ms)
+    keep = spk_t > tnow - 200
+    spk_i, spk_t = spk_i[keep], spk_t[keep]
+    rec = spk_i[spk_t > tnow - 100]
+    R = {k: float(np.isin(rec, v).sum() / max(1, len(v)) / 0.1) for k, v in OUTS.items()}
+    # 3) nöronların söylediği hareket
+    fwd = min(1.3, R["ileri"] / 15.0)
+    turn = (R["donL"] - R["donR"]) / 40.0          # + = sola
+    if R["kacis"] > 10: mode, act = "kacis", np.array([1.5, 1.5])
+    elif R["geri"] > 10: mode, act = "geri", -np.ones(2) * min(1.2, R["geri"] / 15)
+    elif R["yeme"] > 2: mode, act = "ye", np.zeros(2)
+    elif fwd > 0.05:
+        m = min(0.8, abs(turn)); mode = "yuru"
+        act = fwd * (np.array([1 - m, 1.0]) if turn > 0 else np.array([1.0, 1 - m]))
+    elif abs(turn) > 0.05:
+        k = min(0.8, abs(turn)); mode = "don"
+        act = np.array([-k, k]) if turn > 0 else np.array([k, -k])
+    else:
+        mode, act = "dur", np.zeros(2)
+    where = ", ".join(touching) or "boş zemin"
+    smell = []
+    if odor[0, 2:].mean() > 0.02: smell.append("meyve kokusu")
+    if odor[1, 2:].mean() > 0.02: smell.append("CO2")
+    status = f"Bastığı yer: {where}" + (f" · kokladığı: {', '.join(smell)}" if smell else "") + f"  →  {LAB[mode]}"
+    if mode != last_mode:
+        log.append({"t": round(T, 2), "mod": mode, "yer": where}); last_mode = mode
+        print(f"{T:6.2f}s {status}  {json.dumps({k: round(v, 1) for k, v in R.items()})}", flush=True)
+    # 4) fizik (+ kayıt açıksa video karesi)
+    world_last = None
+    try:
+        for j in range(steps):
+            obs, *_ = sim.step(act)
+            frame = sim.render()[0]
+            if frame is None: continue
+            world = Image.fromarray(frame).resize((BW, BH))
+            world_last = world
+            if writer is None: continue
+            tf = T * 1000 + (j + 1) * 0.1
+            bt = 100 + tf
+            img = base_rgb.copy()
+            for i in np.unique(spk_i[(spk_t > bt - 40) & (spk_t <= bt)]):
+                dot(img, i, (255, 120, 255) if i in motor_set else (255, 215, 80), 2 if i in motor_set else 1)
+            for i in allt:
+                if inr[slot[i]] > (40 if i in vis_set else 1): dot(img, i, (255, 255, 255), 1)
+            brain = Image.fromarray(np.clip(img, 0, 255).astype(np.uint8)); d = ImageDraw.Draw(brain)
+            d.text((16, 10), ("Canlı beyin · gözler açık" if VISION else "Canlı beyin"), font=f_b, fill=(230, 235, 245))
+            d.text((16, 36), "beyaz = uyarılan duyu nöronu · sarı = ateşleyen · pembe = kas komutu", font=f_s, fill=(160, 170, 190))
+            for n_, (k, lab) in enumerate([("ileri", "İleri (DNp09)"), ("donL", "Sola dön"), ("donR", "Sağa dön"),
+                                            ("geri", "Geri (MDN)"), ("kacis", "Kaçış (DNp01)"), ("yeme", "Yeme kasları")]):
+                yy = 428 + n_ * 21
+                d.text((16, yy), lab, font=f_s, fill=(200, 205, 220))
+                bl = int(min(1.0, R[k] / 60.0) * 420)
+                d.rectangle((170, yy + 4, 590, yy + 15), fill=(30, 38, 56))
+                if bl > 0: d.rectangle((170, yy + 4, 170 + bl, yy + 15), fill=(90, 200, 250) if k in ("ileri", "donL", "donR") else (255, 93, 115))
+                d.text((600, yy), f"{R[k]:5.1f} Hz", font=f_s, fill=(160, 170, 190))
+            wv = world.copy(); dw = ImageDraw.Draw(wv)
+            dw.rectangle((0, 0, 232, 36), fill=(11, 15, 23)); dw.text((14, 7), "Yapay dünya (3D fizik)", font=f_b, fill=(230, 235, 245))
+            canvas = Image.new("RGB", (BW * 2, BH + 70), (11, 15, 23)); canvas.paste(wv, (0, 0)); canvas.paste(brain, (BW, 0))
+            dc = ImageDraw.Draw(canvas)
+            dc.text((16, BH + 10), f"t = {tf/1000:6.2f} sn", font=f_reg, fill=(160, 170, 190))
+            for n_, nm in enumerate([p[0] for p in PATCH] + ["Koku kaynağı (CO2 yeşil)"]):
+                dc.text((280 + n_ * 85, BH + 10), "● " + nm, font=f_reg, fill=LEG_COL[n_])
+            dc.text((16, BH + 36), status, font=f_b, fill=(230, 235, 245) if mode == "dur" else (255, 225, 120))
+            writer.send(np.asarray(canvas).tobytes())
+    except PhysicsError:
+        print("fizik hatası", flush=True); break
+    # 5) canlı izleme dosyaları
+    win = (spk_t > tnow - 40)
+    fired = np.unique(spk_i[win]); fired_rows = b2row[fired]; fired_rows = fired_rows[fired_rows >= 0]
+    stim_b = [b for b in allt if inr[slot[b]] > (40 if b in vis_set else 1)]
+    stim_rows = b2row[stim_b] if stim_b else np.zeros(0, int)
+    state = {"t": round(T + CHUNK / 1000, 3), "run_s": RUN_S, "mode": mode, "status": status,
+             "R": {k: round(v, 1) for k, v in R.items()}, "fired": fired_rows.tolist(),
+             "motor": [int(r) for r in b2row[np.intersect1d(fired, motor_all)] if r >= 0],
+             "stim": [int(r) for r in stim_rows if r >= 0], "fly": [round(float(fx), 2), round(float(fy), 2)],
+             "touch": touching, "smell": smell, "nfired": int(len(fired)), "done": False,
+             "vision": bool(VISION), "kayit": writer is not None,
+             "kayit_dosya": os.path.basename(rec_path) if rec_path else None,
+             "elapsed": round(time.time() - t0)}
+    if world_last is not None:
+        b = io.BytesIO(); world_last.save(b, "JPEG", quality=80); atomic_write(LIVE + r"\dunya.jpg", b.getvalue())
+    atomic_write(LIVE + r"\durum.json", json.dumps(state, ensure_ascii=False).encode("utf-8"))
+    if c % 50 == 0:
+        print(f"... {T:.1f}s ({time.time()-t0:.0f} sn)", flush=True)
+    c += 1
+
+if writer is not None:
+    writer.close(); print("kayıt bitti:", rec_path, flush=True)
+state["done"] = True; state["kayit"] = False
+atomic_write(LIVE + r"\durum.json", json.dumps(state, ensure_ascii=False).encode("utf-8"))
+json.dump({"olaylar": log}, open(BASE + r"\sonuc\dunya2_log.json", "w", encoding="utf-8"), ensure_ascii=False)
+print("bitti", round(time.time() - t0), "sn", flush=True)
